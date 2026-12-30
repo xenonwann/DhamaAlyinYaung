@@ -185,7 +185,7 @@
       'gal.ygnAltar': 'North Okkalapa (Yangon) — White seated Buddha upon the intricately carved teakwood altar.',
       'gal.ygnInterview': 'North Okkalapa (Yangon) — One-on-one meditation guidance and Dhamma interview.',
       'gal.candlelight': 'Candlelit white marble Buddha adorned with chrysanthemum offerings.',
-      'gal.noviceBell': 'Novice monk (Ko Yin A Shin SanDiMa) ringing the temple bell. Photographer: Patrick Wan.',
+      'gal.noviceBell': 'Novice monk (Ko Yin A Shin SanDiMa) ringing the temple bell. Photographer: Wan.',
       'gal.almsRound': 'Resident monks walking in mindful line during morning alms collection.',
       'gal.groupMed': 'Silent afternoon sitting practice bringing together monks, nuns, and lay yogis.',
       'gal.groupChant': 'Evening chanting and devotion inside the main hall.',
