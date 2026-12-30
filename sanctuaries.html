@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore all three Dhamma Alin Yaung sanctuaries in Myanmar: Nat Kyi Chaung (Paung), Moke Ta Ma (Mottama), and North Okkalapa (Yangon).">
+  <title>Our Three Sanctuaries — Dhamma Alin Yaung</title>
+  <link rel="icon" type="image/png" href="assets/images/emblem-ashoka.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+Myanmar:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-title-key="title.sanctuaries">
+  <a href="#main-content" class="skip-link" data-i18n="skip.main">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="site-header__inner">
+      <div class="site-header__left">
+        <button class="menu-trigger" type="button" data-drawer-open aria-expanded="false" aria-controls="nav-drawer" data-i18n-aria="aria.openMenu" aria-label="Open navigation menu">
+          <span class="menu-trigger__lines" aria-hidden="true"><span></span><span></span></span>
+        </button>
+        <a class="brand" href="index.html">
+          <img class="brand__emblem" src="assets/images/emblem-ashoka.png" alt="Ashoka Lion Dharmachakra Emblem" width="32" height="44">
+          <span class="brand__text">
+            <span class="brand__name" data-i18n="brand.name">Dhamma Alin Yaung</span>
+            <span class="brand__sub" data-i18n="brand.sub">Pa-Auk Tawya • Est. 1999</span>
+          </span>
+        </a>
+      </div>
+
+      <nav class="site-nav" data-i18n-aria="aria.primaryNav" aria-label="Primary navigation">
+        <a class="site-nav__link" href="index.html" data-i18n="nav.home">Home</a>
+        <a class="site-nav__link" href="about.html" data-i18n="nav.about">About</a>
+        <a class="site-nav__link" href="sanctuaries.html" data-i18n="nav.sanctuaries">Sanctuaries</a>
+        <a class="site-nav__link" href="guide.html" data-i18n="nav.guide">Visitor Guide</a>
+      </nav>
+
+      <div class="site-header__right">
+        <a class="header-cta" href="contact.html" data-i18n="cta.contact">Contact Us</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" aria-hidden="true"></div>
+  <aside id="nav-drawer" class="nav-drawer" aria-hidden="true" aria-label="Menu">
+    <div class="nav-drawer__top">
+      <a class="brand" href="index.html">
+        <img class="brand__emblem" src="assets/images/emblem-ashoka.png" alt="" width="28" height="38" style="filter: brightness(0) invert(1) sepia(0.32) saturate(1.4) hue-rotate(5deg);">
+        <span class="brand__text"><span class="brand__name" data-i18n="brand.name">Dhamma Alin Yaung</span></span>
+      </a>
+      <button class="nav-drawer__close" type="button" data-drawer-close data-i18n-aria="aria.closeMenu" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="20" height="20" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <ul class="nav-drawer__list">
+      <li class="nav-drawer__item"><a class="nav-drawer__link" href="index.html"><span data-i18n="nav.home">Home</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+      <li class="nav-drawer__item"><a class="nav-drawer__link" href="about.html"><span data-i18n="nav.about">About</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+      <li class="nav-drawer__item"><a class="nav-drawer__link" href="sanctuaries.html"><span data-i18n="nav.sanctuaries">Sanctuaries</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+      <li class="nav-drawer__item"><a class="nav-drawer__link" href="guide.html"><span data-i18n="nav.guide">Visitor Guide</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+      <li class="nav-drawer__item"><a class="nav-drawer__link" href="contact.html"><span data-i18n="nav.contact">Contact Us</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+    </ul>
+    <div class="nav-drawer__footer">
+      <a class="nav-drawer__phone" href="tel:+959405044424">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" width="18" height="18" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        +95 9 405 044 424
+      </a>
+      <p class="nav-drawer__meta" data-i18n="drawer.tagline">Three Theravada meditation sanctuaries in Myanmar dedicated to stillness, discipline, and wisdom since 1999.</p>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- Sub-Hero -->
+    <section class="sub-hero">
+      <div class="sub-hero__media">
+        <img src="assets/images/vista-twilight-river.jpg" alt="Twilight view over the river and white pagoda near Dhamma Alin Yaung" fetchpriority="high">
+      </div>
+      <div class="sub-hero__scrim" aria-hidden="true"></div>
+      <div class="container sub-hero__content">
+        <p class="breadcrumb" data-i18n="nav.sanctuaries">Sanctuaries</p>
+        <p class="eyebrow eyebrow--light" data-i18n="sanc.hero.eyebrow">Three Locations in Myanmar</p>
+        <h1 class="sub-hero__title" data-i18n="sanc.hero.title">Our Sanctuaries</h1>
+        <p class="sub-hero__subtitle" data-i18n="sanc.hero.subtitle">From forested hillsides in Mon State to a peaceful urban monastery in Yangon—three doors into the same quiet refuge.</p>
+      </div>
+    </section>
+
+    <!-- Branch 1: Paung -->
+    <section id="paung" class="section section--alabaster branch-detail">
+      <div class="container">
+        <div class="editorial-split">
+          <div data-reveal="scale">
+            <button class="editorial-split__media editorial-split__media--landscape media-frame" type="button" style="width: 100%; display: block; cursor: pointer;" data-lightbox="assets/images/paung-hilltop-pagoda.jpg" data-lb-group="paung" data-caption-key="gal.paungBuddha">
+              <img src="assets/images/paung-hilltop-pagoda.jpg" alt="Hilltop pagoda at Nat Kyi Chaung, Paung overlooking distant hills" loading="lazy">
+            </button>
+            <div class="branch-thumbs">
+              <button class="branch-thumb" type="button" data-lightbox="assets/images/paung-reclining-buddha.jpg" data-lb-group="paung" data-caption-key="gal.paungReclining">
+                <img src="assets/images/paung-reclining-buddha.jpg" alt="Golden Reclining Buddha" loading="lazy">
+              </button>
+              <button class="branch-thumb" type="button" data-lightbox="assets/images/paung-misty-path.jpg" data-lb-group="paung" data-caption-key="gal.paungPath">
+                <img src="assets/images/paung-misty-path.jpg" alt="Misty green walkway" loading="lazy">
+              </button>
+              <button class="branch-thumb" type="button" data-lightbox="assets/images/paung-sima-hall.jpg" data-lb-group="paung" data-caption-key="gal.paungSima">
+                <img src="assets/images/paung-sima-hall.jpg" alt="Wooden Sima Hall" loading="lazy">
+              </button>
+            </div>
+          </div>
+
+          <div class="editorial-split__body" data-reveal data-delay="1">
+            <p class="eyebrow eyebrow--line" data-i18n="branch.paung.region">Mon State • Forest Sanctuary</p>
+            <h2 data-i18n="branch.paung.title">Nat Kyi Chaung (Paung)</h2>
+            <p data-i18n="sanc.paung.desc1">Surrounded by lush rubber trees and quiet hills in Paung Township, Mon State, Nat Kyi Chaung offers an authentic forest-monastery atmosphere ideal for unhurried contemplation.</p>
+            <p data-i18n="sanc.paung.desc2">Practitioners walk beneath shaded canopies between residential quarters, the Golden Reclining Buddha hall, the open-air dining pavilion, and the historic timber Sima hall.</p>
+            <div class="branch-meta">
+              <div class="branch-meta__row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span data-i18n="sanc.paung.addr">PH55+9GV, Yay Twin Gone, Kawt Ka Daik Village Tract, Paung Township, Mon State</span>
+              </div>
+              <div class="branch-meta__row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                <span>16.7084837, 97.5587919</span>
+              </div>
+            </div>
+            <div class="dual-cta">
+              <a class="btn-primary" href="tel:+959405044424" data-i18n="cta.callPhone">Call +95 9 405 044 424</a>
+              <a class="btn-outline" href="https://maps.app.goo.gl/ozGnzq2En5vgAoDr8" target="_blank" rel="noopener noreferrer" data-i18n="cta.viewMap">Open in Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Branch 2: Moke Ta Ma -->
+    <section id="motetama" class="section section--sand branch-detail">
+      <div class="container">
+        <div class="editorial-split editorial-split--reverse">
+          <div data-reveal="scale">
+            <button class="editorial-split__media editorial-split__media--landscape media-frame" type="button" style="width: 100%; display: block; cursor: pointer;" data-lightbox="assets/images/hero-sanctuary.jpg" data-lb-group="motetama" data-caption-key="gal.motetamaHall">
+              <img src="assets/images/hero-sanctuary.jpg" alt="Moke Ta Ma three-Buddha arched meditation hall" loading="lazy">
+            </button>
+            <div class="branch-thumbs">
+              <button class="branch-thumb" type="button" data-lightbox="assets/images/motetama-gate.jpg" data-lb-group="motetama" data-caption-key="gal.motetamaGate">
+                <img src="assets/images/motetama-gate.jpg" alt="Moke Ta Ma entrance gate" loading="lazy">
+              </button>
+              <button class="branch-thumb" type="button" data-lightbox="assets/images/motetama-river-pagoda.jpg" data-lb-group="motetama" data-caption-key="gal.motetamaPagoda">
+                <img src="assets/images/motetama-river-pagoda.jpg" alt="Hilltop pagoda overlooking river" loading="lazy">
+              </button>
+              <button class="branch-thumb" type="button" data-lightbox="assets/images/motetama-dining-hall.jpg" data-lb-group="motetama" data-caption-key="gal.motetamaDana">
+                <img src="assets/images/motetama-dining-hall.jpg" alt="Moke Ta Ma dining pavilion" loading="lazy">
+              </button>
+            </div>
+          </div>
+
+          <div class="editorial-split__body" data-reveal data-delay="1">
+            <p class="eyebrow eyebrow--line" data-i18n="branch.motetama.region">Mon State • Thein Daw Sanctuary</p>
+            <h2 data-i18n="branch.motetama.title">Moke Ta Ma (Mottama)</h2>
+            <p data-i18n="sanc.motetama.desc1">Overlooking the river valley at Mottama, Dhamma Alin Yaung (3) welcomes visitors through its distinctive modern gatehouse into a serene complex anchored by the luminous white ordination hall (Thein Daw).</p>
+            <p data-i18n="sanc.motetama.desc2">Inside, three sculpted marble Buddhas stand before tall arched windows, while the hillside pagoda outside frames wide twilight horizons across the water.</p>
+            <div class="branch-meta">
+              <div class="branch-meta__row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span data-i18n="sanc.motetama.addr">GJP4+PCG, Mottama, Paung Township, Mon State</span>
+              </div>
+              <div class="branch-meta__row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                <span>16.5368086, 97.6060829</span>
+              </div>
+            </div>
+            <div class="dual-cta">
+              <a class="btn-primary" href="tel:+959405044424" data-i18n="cta.callPhone">Call +95 9 405 044 424</a>
+              <a class="btn-outline" href="https://maps.app.goo.gl/gFjG9yCZAwEL2ymC6" target="_blank" rel="noopener noreferrer" data-i18n="cta.viewMap">Open in Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Branch 3: North Okkalapa -->
+    <section id="yangon" class="section section--alabaster branch-detail">
+      <div class="container">
+        <div class="editorial-split">
+          <div data-reveal="scale">
+            <button class="editorial-split__media editorial-split__media--landscape media-frame" type="button" style="width: 100%; display: block; cursor: pointer;" data-lightbox="assets/images/ygn-dhamma-hall.jpg" data-lb-group="yangon" data-caption-key="gal.ygnHall">
+              <img src="assets/images/ygn-dhamma-hall.jpg" alt="Exterior of Dhamma hall in North Okkalapa, Yangon" loading="lazy">
+            </button>
+            <div class="branch-thumbs">
+              <button class="branch-thumb" type="button" data-lightbox="assets/images/ygn-meditation-hall.jpg" data-lb-group="yangon" data-caption-key="gal.ygnMeditation">
+                <img src="assets/images/ygn-meditation-hall.jpg" alt="Group meditation hall" loading="lazy">
+              </button>
+              <button class="branch-thumb" type="button" data-lightbox="assets/images/ygn-buddha-altar.jpg" data-lb-group="yangon" data-caption-key="gal.ygnAltar">
+                <img src="assets/images/ygn-buddha-altar.jpg" alt="Carved teak altar" loading="lazy">
+              </button>
+              <button class="branch-thumb" type="button" data-lightbox="assets/images/ygn-interview.jpg" data-lb-group="yangon" data-caption-key="gal.ygnInterview">
+                <img src="assets/images/ygn-interview.jpg" alt="Dhamma interview session" loading="lazy">
+              </button>
+            </div>
+          </div>
+
+          <div class="editorial-split__body" data-reveal data-delay="1">
+            <p class="eyebrow eyebrow--line" data-i18n="branch.ygn.region">Yangon Region • City Refuge</p>
+            <h2 data-i18n="branch.ygn.title">North Okkalapa (Yangon)</h2>
+            <p data-i18n="sanc.ygn.desc1">Located peacefully near Thudhamma Road in North Okkalapa, our Yangon branch brings the steady rhythm of the Pa-Auk Tawya tradition within easy reach of city devotees and arriving international visitors.</p>
+            <p data-i18n="sanc.ygn.desc2">The sanctuary centers around a bright, timber-ceilinged meditation hall housing a serene white Buddha image seated upon a finely carved teakwood altar.</p>
+            <div class="branch-meta">
+              <div class="branch-meta__row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span data-i18n="sanc.ygn.addr">V4MX+4X8, near Thudhamma Rd &amp; Shwe Bhone Pwint Pagoda St, North Okkalapa Township, Yangon</span>
+              </div>
+              <div class="branch-meta__row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                <span>16.8827903, 96.1499575</span>
+              </div>
+            </div>
+            <div class="dual-cta">
+              <a class="btn-primary" href="tel:+959405044424" data-i18n="cta.callPhone">Call +95 9 405 044 424</a>
+              <a class="btn-outline" href="https://maps.app.goo.gl/2dKxYY3zq4Xt2a2r9" target="_blank" rel="noopener noreferrer" data-i18n="cta.viewMap">Open in Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__emblem-wrap">
+        <img class="footer__emblem" src="assets/images/emblem-ashoka.png" alt="Dhamma Alin Yaung Emblem" width="46" height="68" loading="lazy">
+        <p class="footer__title" data-i18n="brand.name">Dhamma Alin Yaung</p>
+        <p class="footer__lineage" data-i18n="footer.lineage">Theravada Buddhism • Pa-Auk Tawya Lineage</p>
+      </div>
+      <div class="footer__connect">
+        <h3 data-i18n="footer.contactHeading">Connect</h3>
+        <a class="footer__phone" href="tel:+959405044424">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" width="22" height="22" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +95 9 405 044 424
+        </a>
+        <p data-i18n="footer.hoursNote">Please call ahead regarding retreat availability, monastery visits, or dāna offerings.</p>
+      </div>
+      <div class="footer__bottom">
+        <p data-i18n="footer.copyright">© 1999–2026 Dhamma Alin Yaung (Pa-Auk Tawya)</p>
+        <p class="footer__credit">
+          <span data-i18n="footer.creditPrefix">Made by Wan (Contact:</span>
+          <a href="mailto:xenonwann@gmail.com">xenonwann@gmail.com</a><span data-i18n="footer.creditSuffix">)</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image Preview">
+    <button class="lightbox__close" type="button" data-i18n-aria="aria.closeLightbox" aria-label="Close image preview">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="22" height="22" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" data-i18n-aria="aria.prevImage" aria-label="Previous image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="22" height="22" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" alt="">
+      <figcaption><p class="lightbox__caption"></p><p class="lightbox__counter"></p></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" type="button" data-i18n-aria="aria.nextImage" aria-label="Next image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="22" height="22" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+    </button>
+  </div>
+
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>

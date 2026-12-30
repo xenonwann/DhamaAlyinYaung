@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dhamma Alin Yaung (ဓမ္မအလင်းရောင်) — Theravada Buddhist Meditation Sanctuary in the Pa-Auk Tawya tradition with three branches in Myanmar: Nat Kyi Chaung (Paung), Moke Ta Ma, and North Okkalapa (Yangon).">
+  <title>Dhamma Alin Yaung — Theravada Meditation Sanctuary (Pa-Auk Tawya)</title>
+  <link rel="icon" type="image/png" href="assets/images/emblem-ashoka.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+Myanmar:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-title-key="title.home">
+  <a href="#main-content" class="skip-link" data-i18n="skip.main">Skip to main content</a>
+
+  <!-- Adaptive Frosted Header -->
+  <header class="site-header" role="banner">
+    <div class="site-header__inner">
+      <div class="site-header__left">
+        <button class="menu-trigger" type="button" data-drawer-open aria-expanded="false" aria-controls="nav-drawer" data-i18n-aria="aria.openMenu" aria-label="Open navigation menu">
+          <span class="menu-trigger__lines" aria-hidden="true"><span></span><span></span></span>
+        </button>
+        <a class="brand" href="index.html">
+          <img class="brand__emblem" src="assets/images/emblem-ashoka.png" alt="Ashoka Lion Dharmachakra Emblem" width="32" height="44">
+          <span class="brand__text">
+            <span class="brand__name" data-i18n="brand.name">Dhamma Alin Yaung</span>
+            <span class="brand__sub" data-i18n="brand.sub">Pa-Auk Tawya • Est. 1999</span>
+          </span>
+        </a>
+      </div>
+
+      <nav class="site-nav" data-i18n-aria="aria.primaryNav" aria-label="Primary navigation">
+        <a class="site-nav__link" href="index.html" data-i18n="nav.home">Home</a>
+        <a class="site-nav__link" href="about.html" data-i18n="nav.about">About</a>
+        <a class="site-nav__link" href="sanctuaries.html" data-i18n="nav.sanctuaries">Sanctuaries</a>
+        <a class="site-nav__link" href="guide.html" data-i18n="nav.guide">Visitor Guide</a>
+      </nav>
+
+      <div class="site-header__right">
+        <a class="header-cta" href="contact.html" data-i18n="cta.contact">Contact Us</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Atlantis-Style Dark-Glass Slide-Out Drawer -->
+  <div class="drawer-backdrop" aria-hidden="true"></div>
+  <aside id="nav-drawer" class="nav-drawer" aria-hidden="true" aria-label="Menu">
+    <div class="nav-drawer__top">
+      <a class="brand" href="index.html">
+        <img class="brand__emblem" src="assets/images/emblem-ashoka.png" alt="" width="28" height="38" style="filter: brightness(0) invert(1) sepia(0.32) saturate(1.4) hue-rotate(5deg);">
+        <span class="brand__text">
+          <span class="brand__name" data-i18n="brand.name">Dhamma Alin Yaung</span>
+        </span>
+      </a>
+      <button class="nav-drawer__close" type="button" data-drawer-close data-i18n-aria="aria.closeMenu" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="20" height="20" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <ul class="nav-drawer__list">
+      <li class="nav-drawer__item"><a class="nav-drawer__link" href="index.html"><span data-i18n="nav.home">Home</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+      <li class="nav-drawer__item"><a class="nav-drawer__link" href="about.html"><span data-i18n="nav.about">About</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+      <li class="nav-drawer__item"><a class="nav-drawer__link" href="sanctuaries.html"><span data-i18n="nav.sanctuaries">Sanctuaries</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+      <li class="nav-drawer__item"><a class="nav-drawer__link" href="guide.html"><span data-i18n="nav.guide">Visitor Guide</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+      <li class="nav-drawer__item"><a class="nav-drawer__link" href="contact.html"><span data-i18n="nav.contact">Contact Us</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+    </ul>
+
+    <div class="nav-drawer__footer">
+      <a class="nav-drawer__phone" href="tel:+959405044424">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" width="18" height="18" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        +95 9 405 044 424
+      </a>
+      <p class="nav-drawer__meta" data-i18n="drawer.tagline">Three Theravada meditation sanctuaries in Myanmar dedicated to stillness, discipline, and wisdom since 1999.</p>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- 1. Full-Viewport Hero -->
+    <section class="hero" aria-label="Sanctuary Welcome">
+      <div class="hero__media">
+        <img class="hero__media-img" src="assets/images/hero-sanctuary.jpg" alt="Three serene white marble Buddha statues framed by tall arched windows inside Dhamma Alin Yaung meditation hall" fetchpriority="high" style="object-position: center 55%;">
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <div class="hero__content">
+        <p class="eyebrow eyebrow--light eyebrow--centered hero__eyebrow" data-i18n="home.hero.eyebrow">Est. 1999 • Theravada Pa-Auk Tawya</p>
+        <h1 class="hero__title" data-i18n="home.hero.title">Dhamma Alin Yaung</h1>
+        <p class="hero__subtitle" data-i18n="home.hero.subtitle">A quiet sanctuary of mindfulness and inner clarity across three serene monasteries in Myanmar—welcoming devotees, meditators, and seekers of peace.</p>
+        <div class="dual-cta dual-cta--center hero__actions">
+          <a class="btn-primary" href="contact.html" data-i18n="cta.contact">Contact Us</a>
+          <a class="btn-outline btn-outline--light hero__explore-desktop" href="sanctuaries.html" data-i18n="cta.exploreSanctuaries">Explore Sanctuaries</a>
+          <button class="btn-outline btn-outline--light hero__explore-mobile" type="button" data-drawer-open aria-expanded="false" aria-controls="nav-drawer" data-i18n="cta.explore">Explore</button>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#manifesto" aria-label="Scroll to introduction">
+        <span class="scroll-cue__label" data-i18n="scroll.label">Scroll</span>
+        <span class="scroll-cue__line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- 2. Manifesto & Sayadaw's Poem -->
+    <section id="manifesto" class="section section--alabaster">
+      <div class="container container--narrow manifesto" data-reveal>
+        <p class="eyebrow eyebrow--centered" data-i18n="home.manifesto.eyebrow">Words of the Abbot</p>
+        <hr class="hairline hairline--center">
+        <blockquote class="manifesto__poem" data-i18n-html="home.manifesto.poem">
+          I have wings,<br>yet I am without a sky to fly…<br><br>I hold the practice book <strong>“Do You Know How to Breathe?”</strong>,<br>yet I claim I have no time to practice…<br><br>Still, remaining days are left to me,<br>yet the passing senses and desires of this world<br>quietly carry us ever closer to mortality…
+        </blockquote>
+        <p class="manifesto__author" data-i18n="home.manifesto.author">— Sayadaw Bhaddanta Dhammapati</p>
+        <p class="manifesto__intro lead" data-i18n="home.manifesto.intro">Rooted in the classical Theravada teachings of the Pa-Auk Tawya tradition since 1999, Dhamma Alin Yaung provides a dignified, unhurried environment where monastics and lay practitioners cultivate virtue, concentration, and liberating insight.</p>
+        <a class="link-explore" href="about.html">
+          <span data-i18n="cta.exploreLineage">Explore Lineage</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        </a>
+
+        <div class="manifesto__facts">
+          <div data-reveal data-delay="1">
+            <div class="fact__value" data-i18n="home.fact.1.value">1999</div>
+            <div class="fact__label" data-i18n="home.fact.1.label">Year Established</div>
+          </div>
+          <div data-reveal data-delay="2">
+            <div class="fact__value" data-i18n="home.fact.2.value">3</div>
+            <div class="fact__label" data-i18n="home.fact.2.label">Sanctuaries in Myanmar</div>
+          </div>
+          <div data-reveal data-delay="3">
+            <div class="fact__value" data-i18n="home.fact.3.value">Theravāda</div>
+            <div class="fact__label" data-i18n="home.fact.3.label">Pa-Auk Tawya Lineage</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Asymmetrical "In The Spotlight" Horizontal Carousel -->
+    <section class="section section--sand spotlight" aria-labelledby="spotlight-heading">
+      <div class="container">
+        <div class="spotlight__layout">
+          <div class="spotlight__intro" data-reveal>
+            <p class="eyebrow eyebrow--line" data-i18n="home.spotlight.eyebrow">In The Spotlight</p>
+            <h2 id="spotlight-heading" data-i18n="home.spotlight.title">Moments of Stillness</h2>
+            <p data-i18n="home.spotlight.desc">Glimpses of daily monastic harmony—morning forest paths, silent group meditation, reverent alms offerings, and candlelit devotion.</p>
+            <div class="spotlight__controls">
+              <button class="carousel-btn" type="button" data-carousel-prev data-i18n-aria="aria.prevSlide" aria-label="Previous spotlight card">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg>
+              </button>
+              <button class="carousel-btn" type="button" data-carousel-next data-i18n-aria="aria.nextSlide" aria-label="Next spotlight card">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </button>
+            </div>
+            <div class="spotlight__progress" aria-hidden="true">
+              <span class="spotlight__seg is-active"></span>
+              <span class="spotlight__seg"></span>
+              <span class="spotlight__seg"></span>
+              <span class="spotlight__seg"></span>
+              <span class="spotlight__seg"></span>
+              <span class="spotlight__seg"></span>
+            </div>
+          </div>
+
+          <div class="spotlight__track-wrap" data-reveal data-delay="1">
+            <div class="spotlight__track" data-carousel-track>
+              <button class="spotlight-card" type="button" data-lightbox="assets/images/paung-misty-path.jpg" data-lb-group="spotlight" data-caption-key="gal.paungPath">
+                <div class="spotlight-card__media">
+                  <img src="assets/images/paung-misty-path.jpg" alt="Misty green forest walkway in Paung" loading="lazy">
+                </div>
+                <span class="spotlight-card__tag" data-i18n="spot.1.tag">Paung Forest</span>
+                <span class="spotlight-card__title" data-i18n="spot.1.title">Misty Morning Walkway</span>
+                <span class="spotlight-card__desc" data-i18n="spot.1.desc">A quiet canopy path ascending through trees at Nat Kyi Chaung before dawn.</span>
+              </button>
+
+              <button class="spotlight-card" type="button" data-lightbox="assets/images/paung-reclining-buddha.jpg" data-lb-group="spotlight" data-caption-key="gal.paungReclining">
+                <div class="spotlight-card__media">
+                  <img src="assets/images/paung-reclining-buddha.jpg" alt="Golden Reclining Buddha at Paung sanctuary" loading="lazy">
+                </div>
+                <span class="spotlight-card__tag" data-i18n="spot.2.tag">Paung Sanctuary</span>
+                <span class="spotlight-card__title" data-i18n="spot.2.title">Golden Reclining Buddha</span>
+                <span class="spotlight-card__desc" data-i18n="spot.2.desc">A peaceful shrine hall for unhurried contemplation beneath the gilded image.</span>
+              </button>
+
+              <button class="spotlight-card" type="button" data-lightbox="assets/images/alms-round.jpg" data-lb-group="spotlight" data-caption-key="gal.almsRound">
+                <div class="spotlight-card__media">
+                  <img src="assets/images/alms-round.jpg" alt="Monks walking in quiet line to receive morning alms" loading="lazy">
+                </div>
+                <span class="spotlight-card__tag" data-i18n="spot.3.tag">Daily Dāna</span>
+                <span class="spotlight-card__title" data-i18n="spot.3.title">The Alms Procession</span>
+                <span class="spotlight-card__desc" data-i18n="spot.3.desc">Resident monks walking in mindful silence to receive morning meal offerings.</span>
+              </button>
+
+              <button class="spotlight-card" type="button" data-lightbox="assets/images/group-meditation.jpg" data-lb-group="spotlight" data-caption-key="gal.groupMed">
+                <div class="spotlight-card__media">
+                  <img src="assets/images/group-meditation.jpg" alt="Group meditation session inside the sanctuary hall" loading="lazy">
+                </div>
+                <span class="spotlight-card__tag" data-i18n="spot.4.tag">Silent Practice</span>
+                <span class="spotlight-card__title" data-i18n="spot.4.title">Group Meditation Hall</span>
+                <span class="spotlight-card__desc" data-i18n="spot.4.desc">Monastics and lay yogis seated together in unified stillness and devotion.</span>
+              </button>
+
+              <button class="spotlight-card" type="button" data-lightbox="assets/images/buddha-candlelight.jpg" data-lb-group="spotlight" data-caption-key="gal.candlelight">
+                <div class="spotlight-card__media">
+                  <img src="assets/images/buddha-candlelight.jpg" alt="Candlelit white marble Buddha surrounded by flowers" loading="lazy">
+                </div>
+                <span class="spotlight-card__tag" data-i18n="spot.5.tag">Evening Shrine</span>
+                <span class="spotlight-card__title" data-i18n="spot.5.title">Candlelit Serenity</span>
+                <span class="spotlight-card__desc" data-i18n="spot.5.desc">Fresh chrysanthemums and quiet candlelight framing the white marble Buddha.</span>
+              </button>
+
+              <button class="spotlight-card" type="button" data-lightbox="assets/images/novice-bell.jpg" data-lb-group="spotlight" data-caption-key="gal.noviceBell">
+                <div class="spotlight-card__media">
+                  <img src="assets/images/novice-bell.jpg" alt="Novice monk Ko Yin A Shin SanDiMa ringing the temple bell" loading="lazy">
+                </div>
+                <span class="spotlight-card__tag" data-i18n="spot.6.tag">Monastic Life</span>
+                <span class="spotlight-card__title" data-i18n="spot.6.title">The Calling of the Bell</span>
+                <span class="spotlight-card__desc" data-i18n="spot.6.desc">A young novice (Ko Yin A Shin SanDiMa) ringing the temple bell. Photographer: Patrick Wan.</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Our Three Sanctuaries -->
+    <section class="section section--alabaster" aria-labelledby="branches-heading">
+      <div class="container">
+        <div class="section-header section-header--center" data-reveal>
+          <p class="eyebrow eyebrow--centered" data-i18n="home.branches.eyebrow">Three Places of Refuge</p>
+          <h2 id="branches-heading" data-i18n="home.branches.title">Our Sanctuaries in Myanmar</h2>
+          <p data-i18n="home.branches.desc">Each sanctuary reflects the same Theravada discipline while offering its own calm landscape—from forested hills in Mon State to a peaceful urban refuge in Yangon.</p>
+        </div>
+
+        <div class="sanctuaries-grid">
+          <article class="sanctuary-card" data-reveal data-delay="1">
+            <div class="sanctuary-card__media">
+              <img src="assets/images/paung-hilltop-buddha.jpg" alt="Seated hillside Buddha overlooking Mon State at Nat Kyi Chaung, Paung" loading="lazy" style="object-position: center 22%;">
+            </div>
+            <div class="sanctuary-card__body">
+              <span class="sanctuary-card__region" data-i18n="branch.paung.region">Mon State • Forest Sanctuary</span>
+              <h3 class="sanctuary-card__title" data-i18n="branch.paung.title">Nat Kyi Chaung (Paung)</h3>
+              <p class="sanctuary-card__desc" data-i18n="branch.paung.short">Tucked among shaded trees and quiet hillsides, featuring the Golden Reclining Buddha, forest walkways, and the Sima hall.</p>
+              <div class="sanctuary-card__footer">
+                <a class="link-explore" href="sanctuaries.html#paung">
+                  <span data-i18n="cta.learnMore">Explore</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                </a>
+                <a class="btn-outline btn-sm" href="https://maps.app.goo.gl/ozGnzq2En5vgAoDr8" target="_blank" rel="noopener noreferrer" aria-label="Open Paung on Google Maps">Maps</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="sanctuary-card" data-reveal data-delay="2">
+            <div class="sanctuary-card__media">
+              <img src="assets/images/motetama-gate.jpg" alt="Architectural entrance gate of Dhamma Alin Yaung 3 in Moke Ta Ma" loading="lazy">
+            </div>
+            <div class="sanctuary-card__body">
+              <span class="sanctuary-card__region" data-i18n="branch.motetama.region">Mon State • Thein Daw Sanctuary</span>
+              <h3 class="sanctuary-card__title" data-i18n="branch.motetama.title">Moke Ta Ma (Mottama)</h3>
+              <p class="sanctuary-card__desc" data-i18n="branch.motetama.short">Home to our grand white-arched ordination hall housing three serene marble Buddhas, modern gatehouse, and river-view pagoda.</p>
+              <div class="sanctuary-card__footer">
+                <a class="link-explore" href="sanctuaries.html#motetama">
+                  <span data-i18n="cta.learnMore">Explore</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                </a>
+                <a class="btn-outline btn-sm" href="https://maps.app.goo.gl/gFjG9yCZAwEL2ymC6" target="_blank" rel="noopener noreferrer" aria-label="Open Moke Ta Ma on Google Maps">Maps</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="sanctuary-card" data-reveal data-delay="3">
+            <div class="sanctuary-card__media">
+              <img src="assets/images/ygn-dhamma-hall.jpg" alt="Dhamma Hall exterior in North Okkalapa, Yangon" loading="lazy">
+            </div>
+            <div class="sanctuary-card__body">
+              <span class="sanctuary-card__region" data-i18n="branch.ygn.region">Yangon Region • City Refuge</span>
+              <h3 class="sanctuary-card__title" data-i18n="branch.ygn.title">North Okkalapa (Yangon)</h3>
+              <p class="sanctuary-card__desc" data-i18n="branch.ygn.short">An accessible city meditation sanctuary featuring a warm teak-ceilinged Dhamma hall, carved wooden altar, and supportive practice spaces.</p>
+              <div class="sanctuary-card__footer">
+                <a class="link-explore" href="sanctuaries.html#yangon">
+                  <span data-i18n="cta.learnMore">Explore</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                </a>
+                <a class="btn-outline btn-sm" href="https://maps.app.goo.gl/2dKxYY3zq4Xt2a2r9" target="_blank" rel="noopener noreferrer" aria-label="Open North Okkalapa on Google Maps">Maps</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Recorded Dhamma Discourses -->
+    <section class="section section--dark" aria-labelledby="videos-heading">
+      <div class="container">
+        <div class="section-header section-header--center" data-reveal>
+          <p class="eyebrow eyebrow--light eyebrow--centered" data-i18n="home.videos.eyebrow">Recorded Teachings</p>
+          <h2 id="videos-heading" data-i18n="home.videos.title">Dhamma Discourses</h2>
+          <p data-i18n="home.videos.desc">Listen directly to foundational guidance on Ānāpānasati (mindfulness of breathing) delivered by Sayadaw Bhaddanta Dhammapati.</p>
+        </div>
+
+        <div class="videos-grid">
+          <article class="video-card" data-reveal data-delay="1">
+            <div class="video-card__player">
+              <video controls preload="none" playsinline poster="assets/images/abbot-portrait.jpg">
+                <source src="assets/videos/anapanasati-intro-paung.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-card__body">
+              <p class="video-card__meta" data-i18n="video.1.meta">Myanmar Discourse • Paung Sanctuary</p>
+              <h3 class="video-card__title" data-i18n="video.1.title">Introduction to Ānāpānasati Meditation</h3>
+              <p class="video-card__desc" data-i18n="video.1.desc">Sayadaw Bhaddanta Dhammapati introduces the core principles and gentle posture of mindfulness of breathing at Dhamma Alin Yaung, Paung.</p>
+            </div>
+          </article>
+
+          <article class="video-card" data-reveal data-delay="2">
+            <div class="video-card__player">
+              <video controls preload="none" playsinline poster="assets/images/ygn-interview.jpg">
+                <source src="assets/videos/yogi-guidelines-2023.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-card__body">
+              <p class="video-card__meta" data-i18n="video.2.meta">English &amp; Guidance • 28 August 2023</p>
+              <h3 class="video-card__title" data-i18n="video.2.title">Meditation Guidelines for New Yogis</h3>
+              <p class="video-card__desc" data-i18n="video.2.desc">Practical orientation and encouraging advice delivered by Sayadaw Bhaddanta Dhammapati for newly arrived retreatants beginning their practice.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Full-Bleed Sanctuary Hall Parallax Banner -->
+    <section class="banner-cta" aria-labelledby="banner-heading">
+      <div class="banner-cta__media" data-parallax>
+        <img src="assets/images/vista-twilight-river.jpg" alt="Twilight glow over the river and hillside pagoda viewed from Dhamma Alin Yaung" loading="lazy" style="object-position: center 55%;">
+      </div>
+      <div class="banner-cta__scrim" aria-hidden="true"></div>
+      <div class="banner-cta__content" data-reveal>
+        <p class="eyebrow eyebrow--light eyebrow--centered" data-i18n="home.banner.eyebrow">Plan Your Visit</p>
+        <h2 id="banner-heading" data-i18n="home.banner.title">A Quiet Space Awaits Your Practice</h2>
+        <p data-i18n="home.banner.desc">Whether you wish to join a meditation retreat, offer dāna, or arrange a respectful visit to one of our three branches, please reach out by phone.</p>
+        <div class="dual-cta dual-cta--center">
+          <a class="btn-primary" href="contact.html" data-i18n="cta.contact">Contact Us</a>
+          <a class="btn-outline btn-outline--light" href="guide.html" data-i18n="cta.visitorGuide">Visitor Guide</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. The Spirit of Generosity (Dāna) -->
+    <section id="dana" class="section section--sand" aria-labelledby="dana-heading">
+      <div class="container">
+        <div class="editorial-split">
+          <div class="editorial-split__media editorial-split__media--portrait media-frame" data-reveal="scale">
+            <img src="assets/images/motetama-dana-meals.jpg" alt="Morning dāna meal offerings at Moke Ta Ma sanctuary" loading="lazy" style="object-position: center 30%;">
+          </div>
+          <div class="editorial-split__body" data-reveal data-delay="1">
+            <p class="eyebrow eyebrow--line" data-i18n="home.dana.eyebrow">The Spirit of Generosity</p>
+            <h2 id="dana-heading" data-i18n="home.dana.title">Supporting the Sanctuary (Dāna)</h2>
+            <p data-i18n="home.dana.p1">Since 1999, every roof, hall, meditation cushion, and daily meal (soon) across our three sanctuaries has been sustained solely by the heartfelt generosity of lay supporters.</p>
+            <p data-i18n="home.dana.p2">In Myanmar Buddhist tradition, dāna is offered freely without obligation—whether toward morning alms meals, monastic requisites, clean drinking water, or the peaceful upkeep of our meditation grounds.</p>
+            <p data-i18n="home.dana.p3">To arrange a meal offering or inquire about supporting a specific branch, please call our sanctuary directly.</p>
+            <div class="dual-cta" style="margin-top: 2rem;">
+              <a class="btn-primary" href="tel:+959405044424" data-i18n="cta.callPhone">Call +95 9 405 044 424</a>
+              <a class="btn-outline" href="contact.html" data-i18n="cta.contact">Contact Us</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Architectural Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__emblem-wrap">
+        <img class="footer__emblem" src="assets/images/emblem-ashoka.png" alt="Dhamma Alin Yaung Emblem" width="46" height="68" loading="lazy">
+        <p class="footer__title" data-i18n="brand.name">Dhamma Alin Yaung</p>
+        <p class="footer__lineage" data-i18n="footer.lineage">Theravada Buddhism • Pa-Auk Tawya Lineage</p>
+      </div>
+
+      <div class="footer__connect">
+        <h3 data-i18n="footer.contactHeading">Connect</h3>
+        <a class="footer__phone" href="tel:+959405044424">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" width="22" height="22" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +95 9 405 044 424
+        </a>
+        <p data-i18n="footer.hoursNote">Please call ahead regarding retreat availability, monastery visits, or dāna offerings.</p>
+      </div>
+
+      <div class="footer__bottom">
+        <p data-i18n="footer.copyright">© 1999–2026 Dhamma Alin Yaung (Pa-Auk Tawya)</p>
+        <p class="footer__credit">
+          <span data-i18n="footer.creditPrefix">Made by Wan (Contact:</span>
+          <a href="mailto:xenonwann@gmail.com">xenonwann@gmail.com</a><span data-i18n="footer.creditSuffix">)</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image Preview">
+    <button class="lightbox__close" type="button" data-i18n-aria="aria.closeLightbox" aria-label="Close image preview">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="22" height="22" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" data-i18n-aria="aria.prevImage" aria-label="Previous image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="22" height="22" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" alt="">
+      <figcaption>
+        <p class="lightbox__caption"></p>
+        <p class="lightbox__counter"></p>
+      </figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" type="button" data-i18n-aria="aria.nextImage" aria-label="Next image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="22" height="22" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+    </button>
+  </div>
+
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>

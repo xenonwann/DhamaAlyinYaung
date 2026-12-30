@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Dhamma Alin Yaung Monastery, founded in 1999 in the Pa-Auk Tawya Theravada tradition, led by Sayadaw Bhaddanta Dhammapati.">
+  <title>About &amp; Lineage — Dhamma Alin Yaung</title>
+  <link rel="icon" type="image/png" href="assets/images/emblem-ashoka.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+Myanmar:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-title-key="title.about">
+  <a href="#main-content" class="skip-link" data-i18n="skip.main">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="site-header__inner">
+      <div class="site-header__left">
+        <button class="menu-trigger" type="button" data-drawer-open aria-expanded="false" aria-controls="nav-drawer" data-i18n-aria="aria.openMenu" aria-label="Open navigation menu">
+          <span class="menu-trigger__lines" aria-hidden="true"><span></span><span></span></span>
+        </button>
+        <a class="brand" href="index.html">
+          <img class="brand__emblem" src="assets/images/emblem-ashoka.png" alt="Ashoka Lion Dharmachakra Emblem" width="32" height="44">
+          <span class="brand__text">
+            <span class="brand__name" data-i18n="brand.name">Dhamma Alin Yaung</span>
+            <span class="brand__sub" data-i18n="brand.sub">Pa-Auk Tawya • Est. 1999</span>
+          </span>
+        </a>
+      </div>
+
+      <nav class="site-nav" data-i18n-aria="aria.primaryNav" aria-label="Primary navigation">
+        <a class="site-nav__link" href="index.html" data-i18n="nav.home">Home</a>
+        <a class="site-nav__link" href="about.html" data-i18n="nav.about">About</a>
+        <a class="site-nav__link" href="sanctuaries.html" data-i18n="nav.sanctuaries">Sanctuaries</a>
+        <a class="site-nav__link" href="guide.html" data-i18n="nav.guide">Visitor Guide</a>
+      </nav>
+
+      <div class="site-header__right">
+        <a class="header-cta" href="contact.html" data-i18n="cta.contact">Contact Us</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" aria-hidden="true"></div>
+  <aside id="nav-drawer" class="nav-drawer" aria-hidden="true" aria-label="Menu">
+    <div class="nav-drawer__top">
+      <a class="brand" href="index.html">
+        <img class="brand__emblem" src="assets/images/emblem-ashoka.png" alt="" width="28" height="38" style="filter: brightness(0) invert(1) sepia(0.32) saturate(1.4) hue-rotate(5deg);">
+        <span class="brand__text"><span class="brand__name" data-i18n="brand.name">Dhamma Alin Yaung</span></span>
+      </a>
+      <button class="nav-drawer__close" type="button" data-drawer-close data-i18n-aria="aria.closeMenu" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="20" height="20" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <ul class="nav-drawer__list">
+      <li class="nav-drawer__item"><a class="nav-drawer__link" href="index.html"><span data-i18n="nav.home">Home</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+      <li class="nav-drawer__item"><a class="nav-drawer__link" href="about.html"><span data-i18n="nav.about">About</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+      <li class="nav-drawer__item"><a class="nav-drawer__link" href="sanctuaries.html"><span data-i18n="nav.sanctuaries">Sanctuaries</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+      <li class="nav-drawer__item"><a class="nav-drawer__link" href="guide.html"><span data-i18n="nav.guide">Visitor Guide</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+      <li class="nav-drawer__item"><a class="nav-drawer__link" href="contact.html"><span data-i18n="nav.contact">Contact Us</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+    </ul>
+    <div class="nav-drawer__footer">
+      <a class="nav-drawer__phone" href="tel:+959405044424">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" width="18" height="18" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        +95 9 405 044 424
+      </a>
+      <p class="nav-drawer__meta" data-i18n="drawer.tagline">Three Theravada meditation sanctuaries in Myanmar dedicated to stillness, discipline, and wisdom since 1999.</p>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- Sub-Hero -->
+    <section class="sub-hero sub-hero--about">
+      <div class="sub-hero__media">
+        <img src="assets/images/ygn-buddha-altar.jpg" alt="White seated Buddha statue on carved teak altar at North Okkalapa sanctuary" fetchpriority="high">
+      </div>
+      <div class="sub-hero__scrim" aria-hidden="true"></div>
+      <div class="container sub-hero__content">
+        <p class="breadcrumb" data-i18n="nav.about">About</p>
+        <p class="eyebrow eyebrow--light" data-i18n="about.hero.eyebrow">Our Heritage • Since 1999</p>
+        <h1 class="sub-hero__title" data-i18n="about.hero.title">Lineage &amp; Sanctuary</h1>
+        <p class="sub-hero__subtitle" data-i18n="about.hero.subtitle">Over two decades of quiet devotion to the Buddha’s teaching in the Pa-Auk Tawya Theravada tradition.</p>
+      </div>
+    </section>
+
+    <!-- Heritage Narrative -->
+    <section class="section section--alabaster">
+      <div class="container container--narrow" data-reveal>
+        <p class="eyebrow eyebrow--line" data-i18n="about.heritage.eyebrow">Founding Vision</p>
+        <h2 data-i18n="about.heritage.title" style="margin-bottom: 1.5rem;">Built on Silence, Generosity &amp; Wisdom</h2>
+        <p class="lead" data-i18n="about.heritage.p1" style="margin-bottom: 1.25rem;">Established in 1999, Dhamma Alin Yaung (“Light of the Dhamma”) was founded to provide an authentic, peaceful sanctuary where both monastics and laypeople could devote themselves wholeheartedly to meditation and moral cultivation.</p>
+        <p data-i18n="about.heritage.p2">Over the years, the sanctuary grew steadily through the unwavering faith and generosity (dāna) of local Myanmar devotees, now caring for practitioners across three distinct locations: Nat Kyi Chaung (Paung), Moke Ta Ma (Mottama), and North Okkalapa (Yangon).</p>
+      </div>
+    </section>
+
+    <!-- Abbot Profile -->
+    <section class="section section--sand">
+      <div class="container">
+        <div class="editorial-split">
+          <div class="editorial-split__media editorial-split__media--portrait media-frame" data-reveal="scale">
+            <img src="assets/images/abbot-portrait.jpg" alt="Portrait of Sayadaw Bhaddanta Dhammapati seated on a carved wooden Dhamma throne" loading="lazy">
+          </div>
+          <div class="editorial-split__body" data-reveal data-delay="1">
+            <p class="eyebrow eyebrow--line" data-i18n="about.abbot.eyebrow">Abbot &amp; Principal Teacher</p>
+            <h2 data-i18n="about.abbot.title">Sayadaw Bhaddanta Dhammapati</h2>
+            <p data-i18n="about.abbot.p1">Guiding the Dhamma Alin Yaung community is Sayadaw Bhaddanta Dhammapati, a respected meditation teacher in the Pa-Auk Tawya tradition known for his clear, compassionate, and direct instruction in Ānāpānasati (mindfulness of breathing).</p>
+            <p data-i18n="about.abbot.p2">Through personal interviews, recorded discourses, and his contemplative manual “သင်အသက်ရှူတတ်ပြီလား” (Do You Know How to Breathe?), Sayadaw encourages practitioners of every age to turn gently from fleeting distractions toward steady inner calm.</p>
+            <div class="quote-box">
+              <p data-i18n="about.abbot.quote">“Time remaining in this life is precious. Begin with one mindful breath, offered sincerely right where you stand.”</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Three Pillars -->
+    <section class="section section--alabaster">
+      <div class="container">
+        <div class="section-header section-header--center" data-reveal>
+          <p class="eyebrow eyebrow--centered" data-i18n="about.pillars.eyebrow">The Threefold Training</p>
+          <h2 data-i18n="about.pillars.title">Foundations of Our Practice</h2>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card" data-reveal data-delay="1">
+            <div class="pillar-card__num">01</div>
+            <p class="pillar-card__pali" data-i18n="pillar.1.pali">Sīla • Moral Discipline</p>
+            <h3 data-i18n="pillar.1.title">Virtue</h3>
+            <p data-i18n="pillar.1.desc">Ethical conduct and the Eight Precepts calm remorse and establish a quiet, trustworthy ground for deep meditation.</p>
+          </article>
+
+          <article class="pillar-card" data-reveal data-delay="2">
+            <div class="pillar-card__num">02</div>
+            <p class="pillar-card__pali" data-i18n="pillar.2.pali">Samādhi • Concentration</p>
+            <h3 data-i18n="pillar.2.title">Stillness</h3>
+            <p data-i18n="pillar.2.desc">Through patient mindfulness of breathing (Ānāpānasati), the scattered mind settles into clarity, poise, and luminous calm.</p>
+          </article>
+
+          <article class="pillar-card" data-reveal data-delay="3">
+            <div class="pillar-card__num">03</div>
+            <p class="pillar-card__pali" data-i18n="pillar.3.pali">Paññā • Insight Wisdom</p>
+            <h3 data-i18n="pillar.3.title">Understanding</h3>
+            <p data-i18n="pillar.3.desc">Guided in accordance with the Theravada Pāli canon, practitioners look directly at the true nature of mind and body.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stages of Practice (Moved from Meditation) -->
+    <section id="practice" class="section section--sand">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <p class="eyebrow eyebrow--line" data-i18n="med.hero.eyebrow">Samatha &amp; Vipassanā</p>
+          <h2 data-i18n="med.hero.title">The Path of Stillness</h2>
+          <p data-i18n="med.hero.subtitle">Guided in the classical Pa-Auk Tawya Theravada tradition—cultivating virtue, steady mindfulness of breathing, and discerning wisdom.</p>
+        </div>
+
+        <div class="journey-layout">
+          <aside class="journey-rail" aria-label="Stages of Practice">
+            <p class="journey-rail__title" data-i18n="med.rail.title">Stages of Practice</p>
+            <div class="journey-rail__list">
+              <button class="journey-rail__btn is-active" type="button" data-stage-target="stage-1" aria-current="true">
+                <span class="journey-rail__bar" aria-hidden="true"></span>
+                <span>
+                  <span class="journey-rail__num" data-i18n="med.stage.1.num">01</span>
+                  <span class="journey-rail__label" data-i18n="med.stage.1.label">Virtue (Sīla)</span>
+                </span>
+              </button>
+              <button class="journey-rail__btn" type="button" data-stage-target="stage-2">
+                <span class="journey-rail__bar" aria-hidden="true"></span>
+                <span>
+                  <span class="journey-rail__num" data-i18n="med.stage.2.num">02</span>
+                  <span class="journey-rail__label" data-i18n="med.stage.2.label">Mindfulness of Breathing</span>
+                </span>
+              </button>
+              <button class="journey-rail__btn" type="button" data-stage-target="stage-3">
+                <span class="journey-rail__bar" aria-hidden="true"></span>
+                <span>
+                  <span class="journey-rail__num" data-i18n="med.stage.3.num">03</span>
+                  <span class="journey-rail__label" data-i18n="med.stage.3.label">Concentration (Samādhi)</span>
+                </span>
+              </button>
+              <button class="journey-rail__btn" type="button" data-stage-target="stage-4">
+                <span class="journey-rail__bar" aria-hidden="true"></span>
+                <span>
+                  <span class="journey-rail__num" data-i18n="med.stage.4.num">04</span>
+                  <span class="journey-rail__label" data-i18n="med.stage.4.label">Insight (Vipassanā)</span>
+                </span>
+              </button>
+            </div>
+          </aside>
+
+          <div class="practice-stages">
+            <article id="stage-1" class="practice-stage" data-reveal>
+              <div class="practice-stage__media media-frame">
+                <img src="assets/images/group-chanting.jpg" alt="Evening chanting and precept devotion in the Sima hall" loading="lazy">
+              </div>
+              <p class="eyebrow eyebrow--line" data-i18n="med.stage.1.eyebrow">Stage One • Foundation</p>
+              <h3 data-i18n="med.stage.1.title">Grounding the Mind in Virtue</h3>
+              <p data-i18n="med.stage.1.p1">In the Theravada path, meditation never stands apart from daily conduct. Before attempting deep stillness, resident yogis undertake the Eight Precepts (or Ten Precepts for monastics), embracing truthfulness, restraint, and harmlessness.</p>
+              <p data-i18n="med.stage.1.p2">Observed alongside Noble Silence during retreat periods, this gentle ethical discipline relieves the mind of inner friction and prepares a clear, receptive space for concentration.</p>
+            </article>
+
+            <article id="stage-2" class="practice-stage" data-reveal>
+              <div class="practice-stage__media media-frame">
+                <img src="assets/images/ygn-meditation-hall.jpg" alt="Practitioners seated in Ānāpānasati meditation inside the timber-ceilinged hall" loading="lazy">
+              </div>
+              <p class="eyebrow eyebrow--line" data-i18n="med.stage.2.eyebrow">Stage Two • Ānāpānasati</p>
+              <h3 data-i18n="med.stage.2.title">Learning to Rest with the Breath</h3>
+              <p data-i18n="med.stage.2.p1">At the heart of Sayadaw Bhaddanta Dhammapati’s instruction is Ānāpānasati—mindful awareness of the natural in-breath and out-breath at the entrance of the nostrils, without forcing or controlling the breath.</p>
+              <p data-i18n="med.stage.2.p2">Rather than striving anxiously, practitioners are guided to keep attention gentle, continuous, and patient, supported by Sayadaw’s practical handbook “သင်အသက်ရှူတတ်ပြီလား” (Do You Know How to Breathe?).</p>
+            </article>
+
+            <article id="stage-3" class="practice-stage" data-reveal>
+              <div class="practice-stage__media media-frame">
+                <img src="assets/images/buddha-candlelight.jpg" alt="Candlelit white marble Buddha representing steady luminous concentration" loading="lazy">
+              </div>
+              <p class="eyebrow eyebrow--line" data-i18n="med.stage.3.eyebrow">Stage Three • Tranquility</p>
+              <h3 data-i18n="med.stage.3.title">Deepening Calm &amp; Clarity</h3>
+              <p data-i18n="med.stage.3.p1">As restlessness subsides through sustained sitting and quiet walking meditation, concentration grows steady and luminous. In the Pa-Auk Tawya method, tranquility (Samatha) strengthens the mind like a clear, still lamp.</p>
+              <p data-i18n="med.stage.3.p2">Regular guidance from resident teachers helps practitioners balance effort and relaxation, gently recognizing hindrances without discouragement.</p>
+            </article>
+
+            <article id="stage-4" class="practice-stage" data-reveal>
+              <div class="practice-stage__media media-frame">
+                <img src="assets/images/ygn-interview.jpg" alt="Dhamma interview and meditation guidance with senior monk" loading="lazy">
+              </div>
+              <p class="eyebrow eyebrow--line" data-i18n="med.stage.4.eyebrow">Stage Four • Wisdom</p>
+              <h3 data-i18n="med.stage.4.title">Seeing Things As They Truly Are</h3>
+              <p data-i18n="med.stage.4.p1">Supported by a quiet, unified mind, practitioners gradually turn wisdom (Paññā) to discern the ever-changing nature of materiality and mentality (nāma-rūpa) and the causes of suffering.</p>
+              <p data-i18n="med.stage.4.p2">This direct, personal understanding ripens compassion, gratitude, and steady peace that stays with the practitioner long after leaving the meditation hall.</p>
+            </article>
+
+            <div class="note-banner" data-reveal>
+              <p data-i18n="med.note">Note on Retreat Dates: Specific retreat periods vary by branch and season. Please call +95 9 405 044 424 directly to confirm current availability and guidance for your stay.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filterable Sanctuary Photo Gallery -->
+    <section class="section section--alabaster" id="gallery">
+      <div class="container">
+        <div class="section-header section-header--center" data-reveal>
+          <p class="eyebrow eyebrow--centered" data-i18n="about.gallery.eyebrow">Sanctuary Archive</p>
+          <h2 data-i18n="about.gallery.title">Life Across Our Three Branches</h2>
+          <p data-i18n="about.gallery.desc">Select a location below to explore quiet corners, shrines, and community moments. Click any photograph to view it full-screen.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter gallery by branch">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true" data-i18n="filter.all">All Photographs</button>
+          <button class="filter-btn" type="button" data-filter="paung" aria-pressed="false" data-i18n="filter.paung">Paung</button>
+          <button class="filter-btn" type="button" data-filter="motetama" aria-pressed="false" data-i18n="filter.motetama">Moke Ta Ma</button>
+          <button class="filter-btn" type="button" data-filter="yangon" aria-pressed="false" data-i18n="filter.yangon">North Okkalapa</button>
+          <button class="filter-btn" type="button" data-filter="monastic" aria-pressed="false" data-i18n="filter.monastic">Monastic Life</button>
+        </div>
+
+        <div class="gallery-grid" data-reveal>
+          <button class="gallery-item" type="button" data-category="motetama" data-lightbox="assets/images/hero-sanctuary.jpg" data-lb-group="archive" data-caption-key="gal.motetamaHall">
+            <img src="assets/images/hero-sanctuary.jpg" alt="Moke Ta Ma ordination hall with three marble Buddhas" loading="lazy">
+            <span class="gallery-item__caption" data-i18n="gal.motetamaHall">Moke Ta Ma — Three serene marble Buddhas framed by arched glass in the grand ordination hall.</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-category="motetama" data-lightbox="assets/images/vista-twilight-river.jpg" data-lb-group="archive" data-caption-key="gal.twilightVista">
+            <img src="assets/images/vista-twilight-river.jpg" alt="Twilight river vista overlooking pagoda" loading="lazy">
+            <span class="gallery-item__caption" data-i18n="gal.twilightVista">Moke Ta Ma — Twilight glow overlooking the river and hillside pagoda.</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-category="paung" data-lightbox="assets/images/paung-misty-path.jpg" data-lb-group="archive" data-caption-key="gal.paungPath">
+            <img src="assets/images/paung-misty-path.jpg" alt="Misty green forest walkway at Paung" loading="lazy">
+            <span class="gallery-item__caption" data-i18n="gal.paungPath">Nat Kyi Chaung (Paung) — Mist settling over the peaceful green forest walkway.</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-category="paung" data-lightbox="assets/images/paung-hilltop-buddha.jpg" data-lb-group="archive" data-caption-key="gal.paungBuddha">
+            <img src="assets/images/paung-hilltop-buddha.jpg" alt="Seated hillside Buddha at Paung at dusk" loading="lazy" style="object-position: center 20%;">
+            <span class="gallery-item__caption" data-i18n="gal.paungBuddha">Nat Kyi Chaung (Paung) — Seated hillside Buddha overlooking the Mon State plains at dusk.</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-category="paung" data-lightbox="assets/images/paung-reclining-buddha.jpg" data-lb-group="archive" data-caption-key="gal.paungReclining">
+            <img src="assets/images/paung-reclining-buddha.jpg" alt="Golden Reclining Buddha at Paung" loading="lazy">
+            <span class="gallery-item__caption" data-i18n="gal.paungReclining">Nat Kyi Chaung (Paung) — Quiet prayer beneath the Golden Reclining Buddha.</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-category="motetama" data-lightbox="assets/images/motetama-gate.jpg" data-lb-group="archive" data-caption-key="gal.motetamaGate">
+            <img src="assets/images/motetama-gate.jpg" alt="Moke Ta Ma entrance gatehouse" loading="lazy">
+            <span class="gallery-item__caption" data-i18n="gal.motetamaGate">Moke Ta Ma — Main architectural entrance gate of Dhamma Alin Yaung (3).</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-category="motetama" data-lightbox="assets/images/motetama-evening-shrine.jpg" data-lb-group="archive" data-caption-key="gal.motetamaEvening">
+            <img src="assets/images/motetama-evening-shrine.jpg" alt="Evening white Buddha reflection on polished floor" loading="lazy" style="object-position: center 20%;">
+            <span class="gallery-item__caption" data-i18n="gal.motetamaEvening">Moke Ta Ma — Evening illumination reflecting across the polished meditation floor.</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-category="motetama" data-lightbox="assets/images/motetama-river-pagoda.jpg" data-lb-group="archive" data-caption-key="gal.motetamaPagoda">
+            <img src="assets/images/motetama-river-pagoda.jpg" alt="Hilltop white pagoda overlooking river valley" loading="lazy">
+            <span class="gallery-item__caption" data-i18n="gal.motetamaPagoda">Moke Ta Ma — Hilltop white pagoda overlooking the river valley during community restoration.</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-category="yangon" data-lightbox="assets/images/ygn-dhamma-hall.jpg" data-lb-group="archive" data-caption-key="gal.ygnHall">
+            <img src="assets/images/ygn-dhamma-hall.jpg" alt="North Okkalapa Dhamma Hall exterior" loading="lazy">
+            <span class="gallery-item__caption" data-i18n="gal.ygnHall">North Okkalapa (Yangon) — Exterior of the main Dhamma hall building.</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-category="yangon" data-lightbox="assets/images/ygn-meditation-hall.jpg" data-lb-group="archive" data-caption-key="gal.ygnMeditation">
+            <img src="assets/images/ygn-meditation-hall.jpg" alt="North Okkalapa meditation hall interior" loading="lazy">
+            <span class="gallery-item__caption" data-i18n="gal.ygnMeditation">North Okkalapa (Yangon) — Yogis seated in quiet group meditation beneath the timber ceiling.</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-category="yangon" data-lightbox="assets/images/ygn-buddha-altar.jpg" data-lb-group="archive" data-caption-key="gal.ygnAltar">
+            <img src="assets/images/ygn-buddha-altar.jpg" alt="White Buddha statue on carved teak altar" loading="lazy">
+            <span class="gallery-item__caption" data-i18n="gal.ygnAltar">North Okkalapa (Yangon) — White seated Buddha upon the intricately carved teakwood altar.</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-category="yangon monastic" data-lightbox="assets/images/ygn-interview.jpg" data-lb-group="archive" data-caption-key="gal.ygnInterview">
+            <img src="assets/images/ygn-interview.jpg" alt="Meditation guidance interview in Yangon hall" loading="lazy">
+            <span class="gallery-item__caption" data-i18n="gal.ygnInterview">North Okkalapa (Yangon) — One-on-one meditation guidance and Dhamma interview.</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-category="paung" data-lightbox="assets/images/paung-kutis.jpg" data-lb-group="archive" data-caption-key="gal.paungKutis">
+            <img src="assets/images/paung-kutis.jpg" alt="Residential quarters surrounded by woodland trees" loading="lazy">
+            <span class="gallery-item__caption" data-i18n="gal.paungKutis">Nat Kyi Chaung (Paung) — Residential meditation quarters nestled amid quiet woodland.</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-category="paung monastic" data-lightbox="assets/images/paung-sima-hall.jpg" data-lb-group="archive" data-caption-key="gal.paungSima">
+            <img src="assets/images/paung-sima-hall.jpg" alt="Monastics and devotees in wooden Sima hall" loading="lazy">
+            <span class="gallery-item__caption" data-i18n="gal.paungSima">Nat Kyi Chaung (Paung) — Monks and lay devotees gathered inside the wooden Sima hall.</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-category="paung" data-lightbox="assets/images/paung-forest-dining.jpg" data-lb-group="archive" data-caption-key="gal.paungDining">
+            <img src="assets/images/paung-forest-dining.jpg" alt="Open forest dining hall at Paung" loading="lazy">
+            <span class="gallery-item__caption" data-i18n="gal.paungDining">Nat Kyi Chaung (Paung) — Open, airy forest dining hall during silent meal practice.</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-category="motetama monastic" data-lightbox="assets/images/motetama-dana-meals.jpg" data-lb-group="archive" data-caption-key="gal.motetamaDana">
+            <img src="assets/images/motetama-dana-meals.jpg" alt="Morning meal offering at Moke Ta Ma" loading="lazy" style="object-position: center 30%;">
+            <span class="gallery-item__caption" data-i18n="gal.motetamaDana">Moke Ta Ma — Monastics and lay supporters during morning dāna meal offerings.</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-category="monastic" data-lightbox="assets/images/alms-round.jpg" data-lb-group="archive" data-caption-key="gal.almsRound">
+            <img src="assets/images/alms-round.jpg" alt="Resident monks walking in mindful alms line" loading="lazy" style="object-position: center 20%;">
+            <span class="gallery-item__caption" data-i18n="gal.almsRound">Resident monks walking in mindful line during morning alms collection.</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-category="monastic" data-lightbox="assets/images/novice-bell.jpg" data-lb-group="archive" data-caption-key="gal.noviceBell">
+            <img src="assets/images/novice-bell.jpg" alt="Novice monk ringing temple bell, photographed by Patrick Wan" loading="lazy" style="object-position: center 20%;">
+            <span class="gallery-item__caption" data-i18n="gal.noviceBell">Novice monk (Ko Yin A Shin SanDiMa) ringing the temple bell. Photographer: Patrick Wan.</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__emblem-wrap">
+        <img class="footer__emblem" src="assets/images/emblem-ashoka.png" alt="Dhamma Alin Yaung Emblem" width="46" height="68" loading="lazy">
+        <p class="footer__title" data-i18n="brand.name">Dhamma Alin Yaung</p>
+        <p class="footer__lineage" data-i18n="footer.lineage">Theravada Buddhism • Pa-Auk Tawya Lineage</p>
+      </div>
+      <div class="footer__connect">
+        <h3 data-i18n="footer.contactHeading">Connect</h3>
+        <a class="footer__phone" href="tel:+959405044424">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" width="22" height="22" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +95 9 405 044 424
+        </a>
+        <p data-i18n="footer.hoursNote">Please call ahead regarding retreat availability, monastery visits, or dāna offerings.</p>
+      </div>
+      <div class="footer__bottom">
+        <p data-i18n="footer.copyright">© 1999–2026 Dhamma Alin Yaung (Pa-Auk Tawya)</p>
+        <p class="footer__credit">
+          <span data-i18n="footer.creditPrefix">Made by Wan (Contact:</span>
+          <a href="mailto:xenonwann@gmail.com">xenonwann@gmail.com</a><span data-i18n="footer.creditSuffix">)</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image Preview">
+    <button class="lightbox__close" type="button" data-i18n-aria="aria.closeLightbox" aria-label="Close image preview">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="22" height="22" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" data-i18n-aria="aria.prevImage" aria-label="Previous image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="22" height="22" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" alt="">
+      <figcaption><p class="lightbox__caption"></p><p class="lightbox__counter"></p></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" type="button" data-i18n-aria="aria.nextImage" aria-label="Next image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="22" height="22" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+    </button>
+  </div>
+
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>
