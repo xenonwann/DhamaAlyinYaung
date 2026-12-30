@@ -1,0 +1,137 @@
+/* ==========================================================================
+   Dhamma Alin Yaung (ဓမ္မအလင်းရောင်) — Design Tokens
+   Crafted for serene readability (ages 30–60) & bilingual EN / MY harmony
+   ========================================================================== */
+
+:root {
+  /* Palette — Warm Alabaster, Deep Obsidian, Antique Temple Gold, Robe Maroon */
+  --bg-alabaster: #F9F6F0;
+  --bg-sand: #EFE9DF;
+  --bg-sand-deep: #E6DDD0;
+  --bg-card: #FFFFFF;
+  --bg-obsidian: #151311;
+  --bg-obsidian-soft: #1F1C19;
+  --bg-obsidian-glass: rgba(21, 19, 17, 0.88);
+  --bg-header-glass-light: rgba(249, 246, 240, 0.97);
+  --bg-header-glass-dark: rgba(21, 19, 17, 0.42);
+
+  --ink-primary: #211D19;
+  --ink-secondary: #564E45;
+  --ink-muted: #6F665B;
+  --ink-on-dark: #F6F2EA;
+  --ink-on-dark-muted: #C4BCB0;
+
+  --accent-gold: #B08A42;
+  --accent-gold-hover: #967231;
+  --accent-gold-light: #D9BA7C;
+  --accent-gold-soft: rgba(176, 138, 66, 0.14);
+  --accent-maroon: #6E2623;
+  --accent-maroon-light: #8D3530;
+
+  --border-subtle: rgba(33, 29, 25, 0.12);
+  --border-strong: rgba(33, 29, 25, 0.24);
+  --border-dark: rgba(246, 242, 234, 0.16);
+  --border-gold: rgba(176, 138, 66, 0.42);
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-my: 'Noto Sans Myanmar', 'Padauk', 'Myanmar Text', sans-serif;
+
+  /* Type Scale — generous defaults for ages 30–60 */
+  --text-base: 1.0625rem;      /* 17px */
+  --text-sm: 0.9375rem;        /* 15px */
+  --text-xs: 0.8125rem;        /* 13px */
+  --text-eyebrow: 0.78rem;     /* ~12.5px tracked caps */
+  --text-lead: clamp(1.125rem, 1.35vw, 1.3rem);
+  --text-h1-hero: clamp(2.6rem, 5.8vw, 5rem);
+  --text-h1-sub: clamp(2.2rem, 4.4vw, 3.75rem);
+  --text-h2: clamp(1.9rem, 3.4vw, 2.9rem);
+  --text-h3: clamp(1.4rem, 2.2vw, 1.85rem);
+  --text-h4: 1.2rem;
+
+  /* Spacing */
+  --header-h: 82px;
+  --container-max: 1280px;
+  --container-narrow: 860px;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --section-py: clamp(4.5rem, 8vw, 7.5rem);
+  --section-py-sm: clamp(3rem, 5.5vw, 4.75rem);
+
+  /* Radii & Shadows */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-pill: 999px;
+  --shadow-soft: 0 14px 40px rgba(21, 19, 17, 0.08);
+  --shadow-lift: 0 22px 54px rgba(21, 19, 17, 0.14);
+  --shadow-dark: 0 28px 64px rgba(0, 0, 0, 0.42);
+
+  /* Motion — breath-paced Atlantis-inspired curves */
+  --ease-breath: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-gentle: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast: 280ms;
+  --dur-med: 580ms;
+  --dur-slow: 850ms;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-header: 100;
+  --z-drawer-backdrop: 200;
+  --z-drawer: 210;
+  --z-lightbox: 300;
+}
+
+/* Myanmar Unicode Script Adjustments
+   Ensures zero clipped diacritics, comfortable line-height, and zero forced letter-spacing */
+html[lang="my"] {
+  --font-display: 'Noto Sans Myanmar', 'Padauk', 'Myanmar Text', sans-serif;
+  --font-body: 'Noto Sans Myanmar', 'Padauk', 'Myanmar Text', sans-serif;
+  --text-base: 1.03125rem;     /* 16.5px — Myanmar glyphs appear slightly larger visually */
+  --text-h1-hero: clamp(2rem, 4.2vw, 3.35rem);
+  --text-h1-sub: clamp(1.85rem, 3.4vw, 2.75rem);
+  --text-h2: clamp(1.55rem, 2.7vw, 2.25rem);
+  --text-h3: clamp(1.25rem, 1.9vw, 1.55rem);
+}
+
+html[lang="my"] body {
+  line-height: 1.9;
+  letter-spacing: 0;
+}
+
+html[lang="my"] h1,
+html[lang="my"] h2,
+html[lang="my"] h3,
+html[lang="my"] h4 {
+  line-height: 1.5;
+  letter-spacing: 0;
+  font-weight: 500;
+}
+
+html[lang="my"] .eyebrow {
+  text-transform: none;
+  letter-spacing: 0.02em;
+  font-size: 0.92rem;
+}
+
+html[lang="my"] .btn-primary,
+html[lang="my"] .btn-outline,
+html[lang="my"] .link-explore,
+html[lang="my"] .site-nav__link,
+html[lang="my"] .nav-drawer__link {
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+/* Avoid synthetic oblique slant on Myanmar script */
+html[lang="my"] em,
+html[lang="my"] i {
+  font-style: normal;
+}
+
+html[lang="my"] .manifesto__poem strong,
+html[lang="my"] .manifesto__poem em {
+  color: var(--accent-maroon);
+  font-weight: 600;
+}

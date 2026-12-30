@@ -1,0 +1,203 @@
+/* ==========================================================================
+   Dhamma Alin Yaung — Serene Animation & Micro-Interaction System
+   Breath-paced easing inspired by Atlantis The Royal for ages 30–60
+   ========================================================================== */
+
+/* Slow architectural Ken Burns drift on hero & banner imagery */
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.065) translate3d(-0.6%, -0.5%, 0);
+  }
+}
+
+/* Subtle vertical entrance for hero stack */
+@keyframes heroRise {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* Architectural hairline scroll cue pulse */
+@keyframes scrollHairline {
+  0% {
+    transform: scaleY(0);
+    transform-origin: top center;
+    opacity: 0.25;
+  }
+  45% {
+    transform: scaleY(1);
+    transform-origin: top center;
+    opacity: 1;
+  }
+  65% {
+    transform: scaleY(1);
+    transform-origin: bottom center;
+    opacity: 0.9;
+  }
+  100% {
+    transform: scaleY(0);
+    transform-origin: bottom center;
+    opacity: 0.2;
+  }
+}
+
+/* Soft fade for switching gallery filters or branch maps */
+@keyframes softFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Applied classes for Hero entrance */
+.hero__media-img {
+  animation: kenBurnsSlow 22s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.hero__eyebrow {
+  animation: heroRise 0.7s var(--ease-breath) 0s both;
+}
+
+.hero__title {
+  animation: heroRise 0.8s var(--ease-breath) 0.08s both;
+}
+
+.hero__subtitle {
+  animation: heroRise 0.85s var(--ease-breath) 0.16s both;
+}
+
+.hero__actions {
+  animation: heroRise 0.85s var(--ease-breath) 0.24s both;
+}
+
+.scroll-cue__line::after {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, var(--accent-gold-light), rgba(246, 242, 234, 0.9));
+  animation: scrollHairline 2.8s var(--ease-gentle) infinite;
+}
+
+/* Progressive-enhancement Scroll Reveals (only hidden when JS is ready) */
+.js-ready [data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 20px, 0);
+  transition:
+    opacity 0.85s var(--ease-breath),
+    transform 0.85s var(--ease-breath);
+  will-change: opacity, transform;
+}
+
+.js-ready [data-reveal="fade"] {
+  transform: none;
+}
+
+.js-ready [data-reveal="scale"] {
+  transform: scale(0.965);
+}
+
+.js-ready [data-reveal].is-revealed {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* Stagger delays */
+.js-ready [data-delay="1"] { transition-delay: 80ms; }
+.js-ready [data-delay="2"] { transition-delay: 160ms; }
+.js-ready [data-delay="3"] { transition-delay: 240ms; }
+.js-ready [data-delay="4"] { transition-delay: 320ms; }
+.js-ready [data-delay="5"] { transition-delay: 400ms; }
+
+/* Staggered Drawer link arrival */
+.nav-drawer .nav-drawer__item {
+  opacity: 0;
+  transform: translateX(-16px);
+  transition: opacity 0.45s var(--ease-breath), transform 0.45s var(--ease-breath);
+}
+
+.nav-drawer.is-open .nav-drawer__item {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.nav-drawer.is-open .nav-drawer__item:nth-child(1) { transition-delay: 90ms; }
+.nav-drawer.is-open .nav-drawer__item:nth-child(2) { transition-delay: 140ms; }
+.nav-drawer.is-open .nav-drawer__item:nth-child(3) { transition-delay: 190ms; }
+.nav-drawer.is-open .nav-drawer__item:nth-child(4) { transition-delay: 240ms; }
+.nav-drawer.is-open .nav-drawer__item:nth-child(5) { transition-delay: 290ms; }
+.nav-drawer.is-open .nav-drawer__item:nth-child(6) { transition-delay: 340ms; }
+
+/* Framed Image Hover Slow Zoom */
+.media-frame {
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-sand-deep);
+}
+
+.media-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.9s var(--ease-breath);
+}
+
+.media-frame:hover img,
+.spotlight-card:hover .spotlight-card__media img,
+.sanctuary-card:hover .sanctuary-card__media img,
+.gallery-item:hover img {
+  transform: scale(1.045);
+}
+
+/* Soft fade helper for dynamic switches */
+.is-fading-in {
+  animation: softFadeIn 0.45s var(--ease-breath) both;
+}
+
+/* Respect Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero__media-img,
+  .hero__eyebrow,
+  .hero__title,
+  .hero__subtitle,
+  .hero__actions,
+  .scroll-cue__line::after {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .js-ready [data-reveal],
+  .js-ready [data-reveal].is-revealed,
+  .nav-drawer .nav-drawer__item {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: opacity 0.2s ease !important;
+  }
+
+  .media-frame img,
+  .btn-primary,
+  .btn-outline,
+  .link-explore::after,
+  .site-header,
+  .nav-drawer {
+    transition-duration: 0.15s !important;
+  }
+}

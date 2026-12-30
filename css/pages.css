@@ -1,0 +1,1856 @@
+/* ==========================================================================
+   Dhamma Alin Yaung — Page-Specific Editorial Layouts
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Full-Viewport Hero (Home)
+   -------------------------------------------------------------------------- */
+.hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: var(--bg-obsidian);
+  color: var(--ink-on-dark);
+  padding: calc(var(--header-h) + 3rem) var(--gutter) 5.5rem;
+}
+
+.hero__media {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.hero__media-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+}
+
+.hero__scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    to bottom,
+    rgba(16, 14, 12, 0.56) 0%,
+    rgba(16, 14, 12, 0.42) 48%,
+    rgba(16, 14, 12, 0.72) 100%
+  );
+}
+
+.hero__content {
+  position: relative;
+  z-index: 2;
+  max-width: 860px;
+  text-align: center;
+}
+
+.hero__title {
+  font-size: var(--text-h1-hero);
+  font-weight: 400;
+  color: #FFFFFF;
+  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+  margin-bottom: 1.25rem;
+}
+
+.hero__eyebrow,
+.hero__title,
+.hero__subtitle,
+.hero__actions {
+  position: relative;
+  z-index: 2;
+}
+
+.hero__subtitle {
+  font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+  line-height: 1.7;
+  color: rgba(246, 242, 234, 0.92);
+  max-width: 62ch;
+  margin: 0 auto 2.35rem;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.hero__explore-desktop {
+  display: none;
+}
+
+.hero__explore-mobile {
+  display: inline-flex;
+}
+
+@media (min-width: 1120px) {
+  .hero__explore-desktop {
+    display: inline-flex;
+  }
+
+  .hero__explore-mobile {
+    display: none;
+  }
+}
+
+/* Architectural Vertical Hairline Scroll Cue */
+.scroll-cue {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+  padding-bottom: 0;
+  color: rgba(246, 242, 234, 0.78);
+}
+
+.scroll-cue__label {
+  font-size: 0.68rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+html[lang="my"] .scroll-cue__label {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.76rem;
+}
+
+.scroll-cue__line {
+  width: 1px;
+  height: 54px;
+  background-color: rgba(246, 242, 234, 0.22);
+  overflow: hidden;
+}
+
+/* --------------------------------------------------------------------------
+   Sub-Hero Banner (Inner Pages)
+   -------------------------------------------------------------------------- */
+.sub-hero {
+  position: relative;
+  min-height: clamp(380px, 56svh, 520px);
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  background-color: var(--bg-obsidian);
+  color: var(--ink-on-dark);
+  padding: calc(var(--header-h) + 3.5rem) 0 clamp(3rem, 6vw, 4.75rem);
+}
+
+.sub-hero__media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.sub-hero__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+}
+
+.sub-hero--about {
+  min-height: clamp(440px, 64svh, 580px);
+}
+
+.sub-hero--about .sub-hero__media {
+  top: var(--header-h);
+}
+
+.sub-hero--about .sub-hero__media img {
+  object-position: center 8%;
+}
+
+.sub-hero__scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    to bottom,
+    rgba(16, 14, 12, 0.58) 0%,
+    rgba(16, 14, 12, 0.45) 42%,
+    rgba(16, 14, 12, 0.8) 100%
+  );
+}
+
+.sub-hero__content {
+  position: relative;
+  z-index: 2;
+  max-width: 780px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-gold-light);
+  margin-bottom: 0.85rem;
+}
+
+html[lang="my"] .breadcrumb {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.88rem;
+}
+
+.breadcrumb a {
+  opacity: 0.78;
+  transition: opacity var(--dur-fast);
+}
+
+.breadcrumb a:hover {
+  opacity: 1;
+}
+
+.sub-hero__title {
+  font-size: var(--text-h1-sub);
+  color: #FFFFFF;
+  margin-bottom: 0.9rem;
+}
+
+.sub-hero__subtitle {
+  font-size: clamp(1rem, 1.3vw, 1.16rem);
+  color: rgba(246, 242, 234, 0.88);
+  max-width: 58ch;
+  line-height: 1.7;
+}
+
+/* --------------------------------------------------------------------------
+   Manifesto / Sayadaw's Poem Block (Home)
+   -------------------------------------------------------------------------- */
+.manifesto {
+  text-align: center;
+}
+
+.manifesto__poem {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 2.2vw, 1.72rem);
+  font-style: italic;
+  line-height: 1.78;
+  color: var(--ink-primary);
+  margin: 1.75rem auto 1.25rem;
+  max-width: 680px;
+}
+
+html[lang="my"] .manifesto__poem {
+  font-style: normal;
+  font-size: clamp(1.08rem, 1.65vw, 1.28rem);
+  line-height: 2.15;
+}
+
+.manifesto__author {
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  margin-bottom: 2.25rem;
+}
+
+html[lang="my"] .manifesto__author {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.95rem;
+}
+
+.manifesto__intro {
+  max-width: 68ch;
+  margin: 0 auto 2rem;
+  color: var(--ink-secondary);
+}
+
+.manifesto__facts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  max-width: 780px;
+  margin: 3rem auto 0;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+@media (max-width: 640px) {
+  .manifesto__facts {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+}
+
+.fact__value {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.2vw, 2.6rem);
+  color: var(--accent-gold-hover);
+  line-height: 1.1;
+  margin-bottom: 0.35rem;
+}
+
+.fact__label {
+  font-size: 0.82rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+}
+
+html[lang="my"] .fact__label {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.9rem;
+}
+
+/* --------------------------------------------------------------------------
+   Asymmetrical "In The Spotlight" Horizontal Carousel (Atlantis Signature)
+   -------------------------------------------------------------------------- */
+.spotlight {
+  overflow: hidden;
+}
+
+.spotlight__layout {
+  display: grid;
+  grid-template-columns: 330px 1fr;
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: start;
+}
+
+@media (max-width: 980px) {
+  .spotlight__layout {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+}
+
+.spotlight__intro {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-top: 0.5rem;
+}
+
+.spotlight__controls {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-top: 1.25rem;
+}
+
+.carousel-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink-primary);
+  background-color: var(--bg-alabaster);
+  transition: background-color var(--dur-fast), border-color var(--dur-fast), color var(--dur-fast);
+}
+
+.carousel-btn:hover {
+  background-color: var(--bg-obsidian);
+  border-color: var(--bg-obsidian);
+  color: var(--ink-on-dark);
+}
+
+.carousel-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.carousel-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* Segmented progress rail */
+.spotlight__progress {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 6px;
+  margin-top: 0.75rem;
+  max-width: 240px;
+}
+
+.spotlight__seg {
+  height: 2px;
+  background-color: var(--border-subtle);
+  border-radius: 2px;
+  transition: background-color var(--dur-med) var(--ease-breath), height var(--dur-fast);
+}
+
+.spotlight__seg.is-active {
+  background-color: var(--accent-gold);
+}
+
+.spotlight__track-wrap {
+  min-width: 0;
+  margin-right: calc(-1 * var(--gutter));
+}
+
+.spotlight__track {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 0.25rem var(--gutter) 1.5rem 0;
+  scrollbar-width: none;
+  cursor: grab;
+}
+
+.spotlight__track:active {
+  cursor: grabbing;
+}
+
+.spotlight__track::-webkit-scrollbar {
+  display: none;
+}
+
+.spotlight-card {
+  flex: 0 0 clamp(275px, 28vw, 355px);
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  text-align: left;
+}
+
+.spotlight-card__media {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-sand-deep);
+}
+
+.spotlight-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.9s var(--ease-breath);
+}
+
+.spotlight-card__tag {
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  font-weight: 500;
+}
+
+html[lang="my"] .spotlight-card__tag {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.84rem;
+}
+
+.spotlight-card__title {
+  font-family: var(--font-display);
+  font-size: 1.48rem;
+  line-height: 1.25;
+  color: var(--ink-primary);
+}
+
+html[lang="my"] .spotlight-card__title {
+  font-size: 1.18rem;
+  line-height: 1.5;
+}
+
+.spotlight-card__desc {
+  font-size: 0.94rem;
+  color: var(--ink-secondary);
+  line-height: 1.65;
+}
+
+/* --------------------------------------------------------------------------
+   Three Sanctuaries Card Grid (Home)
+   -------------------------------------------------------------------------- */
+.sanctuaries-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(1.5rem, 2.8vw, 2.5rem);
+}
+
+@media (max-width: 960px) {
+  .sanctuaries-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .sanctuaries-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sanctuary-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  transition: transform var(--dur-med) var(--ease-breath), box-shadow var(--dur-med) var(--ease-breath);
+}
+
+.sanctuary-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-soft);
+}
+
+.sanctuary-card__media {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: var(--bg-sand-deep);
+}
+
+.sanctuary-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.9s var(--ease-breath);
+}
+
+.sanctuary-card__body {
+  padding: 1.65rem 1.6rem 1.85rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.sanctuary-card__region {
+  font-size: 0.74rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  margin-bottom: 0.55rem;
+  font-weight: 500;
+}
+
+html[lang="my"] .sanctuary-card__region {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.85rem;
+}
+
+.sanctuary-card__title {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  line-height: 1.25;
+  margin-bottom: 0.8rem;
+  color: var(--ink-primary);
+}
+
+html[lang="my"] .sanctuary-card__title {
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
+
+.sanctuary-card__desc {
+  font-size: 0.95rem;
+  color: var(--ink-secondary);
+  margin-bottom: 1.5rem;
+  flex: 1;
+}
+
+.sanctuary-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+/* --------------------------------------------------------------------------
+   Video Discourse Cinema Band (Home & Meditation)
+   -------------------------------------------------------------------------- */
+.videos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+@media (max-width: 860px) {
+  .videos-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.video-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-obsidian-soft);
+  border: 1px solid var(--border-dark);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.video-card__player {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background-color: #0D0B0A;
+}
+
+.video-card__player video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.video-card__body {
+  padding: 1.5rem 1.6rem 1.75rem;
+}
+
+.video-card__meta {
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent-gold-light);
+  margin-bottom: 0.55rem;
+}
+
+html[lang="my"] .video-card__meta {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.86rem;
+}
+
+.video-card__title {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  line-height: 1.3;
+  color: var(--ink-on-dark);
+  margin-bottom: 0.65rem;
+}
+
+html[lang="my"] .video-card__title {
+  font-size: 1.15rem;
+  line-height: 1.55;
+}
+
+.video-card__desc {
+  font-size: 0.93rem;
+  color: var(--ink-on-dark-muted);
+}
+
+/* --------------------------------------------------------------------------
+   Full-Bleed Parallax Invitation Banner
+   -------------------------------------------------------------------------- */
+.banner-cta {
+  position: relative;
+  min-height: clamp(460px, 68svh, 640px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: var(--bg-obsidian);
+  color: var(--ink-on-dark);
+  text-align: center;
+  padding: var(--section-py) var(--gutter);
+}
+
+.banner-cta__media {
+  position: absolute;
+  inset: -8% 0;
+  z-index: 0;
+  will-change: transform;
+}
+
+.banner-cta__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.banner-cta__scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(16, 14, 12, 0.56) 0%,
+    rgba(16, 14, 12, 0.82) 100%
+  );
+}
+
+.banner-cta__content {
+  position: relative;
+  z-index: 2;
+  max-width: 720px;
+}
+
+.banner-cta__content h2 {
+  color: #FFFFFF;
+  margin-bottom: 1.1rem;
+}
+
+.banner-cta__content p {
+  color: rgba(246, 242, 234, 0.9);
+  max-width: 58ch;
+  margin: 0 auto 2.25rem;
+}
+
+/* --------------------------------------------------------------------------
+   Editorial Split Layouts (About Abbot, Dāna, Branch Details)
+   -------------------------------------------------------------------------- */
+.editorial-split {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: clamp(2.25rem, 5vw, 5rem);
+  align-items: center;
+}
+
+.editorial-split--reverse .editorial-split__media {
+  order: 2;
+}
+
+@media (max-width: 900px) {
+  .editorial-split,
+  .editorial-split--reverse {
+    grid-template-columns: 1fr;
+  }
+  .editorial-split--reverse .editorial-split__media {
+    order: 0;
+  }
+}
+
+.editorial-split__media {
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+}
+
+.editorial-split__media--portrait {
+  aspect-ratio: 3 / 4;
+  max-width: 460px;
+  margin: 0 auto;
+}
+
+.editorial-split__media--landscape {
+  aspect-ratio: 4 / 3;
+}
+
+.editorial-split__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.editorial-split__body h2 {
+  margin-bottom: 1.25rem;
+}
+
+.editorial-split__body p + p {
+  margin-top: 1.1rem;
+}
+
+.quote-box {
+  margin-top: 1.75rem;
+  padding: 1.35rem 1.5rem;
+  background-color: var(--bg-sand);
+  border-left: 3px solid var(--accent-gold);
+  border-radius: 0 var(--radius-xs) var(--radius-xs) 0;
+}
+
+.quote-box p {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.22rem;
+  color: var(--ink-primary);
+  line-height: 1.6;
+}
+
+html[lang="my"] .quote-box p {
+  font-style: normal;
+  font-size: 1.05rem;
+  line-height: 1.85;
+}
+
+/* Three Pillars Grid (About) */
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+@media (max-width: 860px) {
+  .pillars-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.pillar-card {
+  padding: 2.25rem 2rem;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-top: 2px solid var(--accent-gold);
+  border-radius: var(--radius-xs);
+}
+
+.pillar-card__num {
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  color: var(--accent-gold);
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+
+.pillar-card__pali {
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent-maroon);
+  margin-bottom: 0.45rem;
+  font-weight: 500;
+}
+
+html[lang="my"] .pillar-card__pali {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.88rem;
+}
+
+.pillar-card h3 {
+  margin-bottom: 0.8rem;
+}
+
+/* Filterable Lightbox Gallery (About) */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  justify-content: center;
+  margin-bottom: 2.75rem;
+}
+
+.filter-btn {
+  min-height: 44px;
+  padding: 0.55rem 1.35rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--ink-secondary);
+  background-color: transparent;
+  transition: background-color var(--dur-fast), color var(--dur-fast), border-color var(--dur-fast);
+}
+
+.filter-btn:hover {
+  border-color: var(--accent-gold);
+  color: var(--ink-primary);
+}
+
+.filter-btn.is-active {
+  background-color: var(--bg-obsidian);
+  border-color: var(--bg-obsidian);
+  color: var(--ink-on-dark);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+@media (max-width: 960px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 580px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.gallery-item {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-sand-deep);
+  cursor: pointer;
+  display: block;
+  width: 100%;
+  text-align: left;
+}
+
+.gallery-item.is-hidden {
+  display: none;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.9s var(--ease-breath);
+}
+
+.gallery-item__caption {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 1.75rem 1.1rem 1rem;
+  background: linear-gradient(to top, rgba(16, 14, 12, 0.82), transparent);
+  color: var(--ink-on-dark);
+  font-size: 0.86rem;
+  line-height: 1.45;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity var(--dur-fast) var(--ease-breath), transform var(--dur-fast) var(--ease-breath);
+}
+
+.gallery-item:hover .gallery-item__caption,
+.gallery-item:focus-visible .gallery-item__caption {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (hover: none) {
+  .gallery-item__caption {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Meditation — Atlantis Vertical Segmented Progress Rail
+   -------------------------------------------------------------------------- */
+.journey-layout {
+  display: grid;
+  grid-template-columns: 290px 1fr;
+  gap: clamp(2rem, 5vw, 4.75rem);
+  align-items: start;
+}
+
+@media (max-width: 960px) {
+  .journey-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+.journey-rail {
+  position: sticky;
+  top: calc(var(--header-h) + 2.25rem);
+  padding: 1.75rem 1.5rem;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+@media (max-width: 960px) {
+  .journey-rail {
+    position: static;
+  }
+}
+
+.journey-rail__title {
+  font-size: 0.76rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  margin-bottom: 1.25rem;
+  font-weight: 600;
+}
+
+html[lang="my"] .journey-rail__title {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.9rem;
+}
+
+.journey-rail__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.journey-rail__btn {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  width: 100%;
+  padding: 0.75rem 0.6rem;
+  text-align: left;
+  border-radius: var(--radius-xs);
+  color: var(--ink-muted);
+  transition: color var(--dur-fast), background-color var(--dur-fast);
+}
+
+.journey-rail__bar {
+  width: 3px;
+  height: 28px;
+  background-color: var(--border-subtle);
+  border-radius: 3px;
+  flex-shrink: 0;
+  transition: background-color var(--dur-med) var(--ease-breath), transform var(--dur-med) var(--ease-breath);
+}
+
+.journey-rail__btn.is-active {
+  color: var(--ink-primary);
+  background-color: var(--bg-alabaster);
+}
+
+.journey-rail__btn.is-active .journey-rail__bar {
+  background-color: var(--accent-gold);
+  transform: scaleY(1.12);
+}
+
+.journey-rail__num {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--accent-gold);
+  display: block;
+  line-height: 1;
+}
+
+.journey-rail__label {
+  font-size: 0.92rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.practice-stages {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(3.5rem, 6vw, 5.25rem);
+}
+
+.practice-stage {
+  scroll-margin-top: calc(var(--header-h) + 2.5rem);
+  padding-bottom: clamp(2.5rem, 4vw, 3.5rem);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.practice-stage:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.practice-stage__media {
+  aspect-ratio: 16 / 10;
+  margin-bottom: 1.85rem;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+}
+
+.practice-stage__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.practice-stage h3 {
+  font-size: clamp(1.65rem, 2.5vw, 2.2rem);
+  margin-bottom: 1rem;
+}
+
+.practice-stage p + p {
+  margin-top: 1rem;
+}
+
+/* --------------------------------------------------------------------------
+   Sanctuaries Page — Branch Mini-Galleries & Etiquette Accordions
+   -------------------------------------------------------------------------- */
+.branch-detail {
+  scroll-margin-top: calc(var(--header-h) + 28px);
+}
+
+.branch-thumbs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin-top: 0.85rem;
+}
+
+.branch-thumb {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: var(--radius-xs);
+  background-color: var(--bg-sand-deep);
+  cursor: pointer;
+}
+
+.branch-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s var(--ease-breath);
+}
+
+.branch-thumb:hover img {
+  transform: scale(1.06);
+}
+
+.branch-meta {
+  margin: 1.5rem 0;
+  padding: 1.25rem 1.4rem;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xs);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  font-size: 0.94rem;
+}
+
+.branch-meta__row {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  color: var(--ink-secondary);
+}
+
+.branch-meta__row svg {
+  width: 18px;
+  height: 18px;
+  color: var(--accent-gold);
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+
+/* Accordion (Residence Guidelines) */
+.accordion {
+  max-width: 860px;
+  margin: 0 auto;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.accordion__item {
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.accordion__trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.45rem 0;
+  text-align: left;
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--ink-primary);
+  min-height: 58px;
+  transition: color var(--dur-fast);
+}
+
+html[lang="my"] .accordion__trigger {
+  font-size: 1.12rem;
+}
+
+.accordion__trigger:hover {
+  color: var(--accent-gold-hover);
+}
+
+.accordion__icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  color: var(--accent-gold);
+  transition: transform 0.35s var(--ease-breath);
+}
+
+.accordion__item.is-open .accordion__icon {
+  transform: rotate(45deg);
+}
+
+.accordion__panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.45s var(--ease-breath);
+}
+
+.accordion__item.is-open .accordion__panel {
+  grid-template-rows: 1fr;
+}
+
+.accordion__inner {
+  overflow: hidden;
+}
+
+.accordion__content {
+  padding-bottom: 1.65rem;
+  color: var(--ink-secondary);
+  line-height: 1.75;
+}
+
+/* --------------------------------------------------------------------------
+   Visitor Guide — What to Bring Packing Cards
+   -------------------------------------------------------------------------- */
+.packing-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(1.25rem, 2.5vw, 2rem);
+}
+
+@media (max-width: 760px) {
+  .packing-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.packing-card {
+  padding: 2rem 1.85rem;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-top: 2px solid var(--accent-gold);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  transition: transform var(--dur-med) var(--ease-breath), box-shadow var(--dur-med) var(--ease-breath);
+}
+
+.packing-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-soft);
+}
+
+.packing-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.packing-card__icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: var(--accent-gold-soft);
+  color: var(--accent-gold-hover);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.packing-card__icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.packing-card__num {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  color: var(--accent-gold);
+  line-height: 1;
+}
+
+.packing-card h3 {
+  font-size: 1.45rem;
+  color: var(--ink-primary);
+}
+
+html[lang="my"] .packing-card h3 {
+  font-size: 1.16rem;
+  line-height: 1.5;
+}
+
+.packing-card__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  color: var(--ink-secondary);
+  font-size: 0.96rem;
+  line-height: 1.65;
+}
+
+.packing-card__list li {
+  position: relative;
+  padding-left: 1.2rem;
+}
+
+.packing-card__list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.72em;
+  width: 6px;
+  height: 1px;
+  background-color: var(--accent-gold);
+}
+
+.guide-callout {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.guide-callout h2 {
+  margin-bottom: 0.9rem;
+}
+
+.guide-callout p {
+  margin-bottom: 2rem;
+}
+
+/* --------------------------------------------------------------------------
+   Visitor Guide — Monastery Rules, Reference PDF Card & Daily Schedule
+   -------------------------------------------------------------------------- */
+.text-link {
+  color: var(--accent-gold-hover);
+  text-decoration: underline;
+  text-decoration-color: rgba(138, 104, 42, 0.45);
+  text-underline-offset: 3px;
+  font-weight: 500;
+  transition: color var(--dur-fast), text-decoration-color var(--dur-fast);
+}
+
+.text-link:hover {
+  color: var(--ink-primary);
+  text-decoration-color: var(--accent-gold);
+}
+
+.rules-intro {
+  max-width: 820px;
+  margin: 0 auto 2.5rem;
+  text-align: center;
+  font-size: 1.02rem;
+  line-height: 1.78;
+  color: var(--ink-secondary);
+}
+
+.rules-list {
+  list-style: none;
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.rule-item {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 1.25rem;
+  align-items: start;
+  padding: 1.65rem 1.85rem;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--accent-gold);
+  border-radius: var(--radius-xs);
+}
+
+.rule-item__num {
+  font-family: var(--font-display);
+  font-size: 1.95rem;
+  line-height: 1;
+  color: var(--accent-gold);
+  padding-top: 0.1rem;
+}
+
+.rule-item__body h3 {
+  font-size: 1.42rem;
+  color: var(--ink-primary);
+  margin-bottom: 0.5rem;
+}
+
+.rule-item__body p {
+  font-size: 0.98rem;
+  line-height: 1.74;
+  color: var(--ink-secondary);
+}
+
+.rule-attire-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 0.85rem;
+}
+
+.rule-attire-card {
+  padding: 1.15rem 1.2rem;
+  background-color: var(--bg-alabaster);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xs);
+}
+
+.rule-attire-card h4 {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-gold-hover);
+  margin-bottom: 0.45rem;
+}
+
+html[lang="my"] .rule-attire-card h4 {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.9rem;
+}
+
+.rule-attire-card p {
+  font-size: 0.91rem;
+  line-height: 1.65;
+  color: var(--ink-secondary);
+}
+
+@media (max-width: 780px) {
+  .rule-attire-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .rule-item {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+    padding: 1.4rem 1.35rem;
+  }
+}
+
+/* Reference PDF Handbook Card */
+.doc-card {
+  max-width: 880px;
+  margin: 2.75rem auto 0;
+  padding: clamp(1.6rem, 3vw, 2.25rem);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-top: 2px solid var(--accent-gold);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-soft);
+}
+
+.doc-card__header {
+  display: flex;
+  gap: 1.35rem;
+  align-items: flex-start;
+}
+
+.doc-card__icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: var(--accent-gold-soft);
+  color: var(--accent-gold-hover);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.doc-card__icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.doc-card__info .eyebrow {
+  margin-bottom: 0.35rem;
+}
+
+.doc-card__info h3 {
+  font-size: clamp(1.45rem, 2.2vw, 1.75rem);
+  color: var(--ink-primary);
+  margin-bottom: 0.3rem;
+}
+
+.doc-card__meta {
+  font-size: 0.84rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--accent-gold-hover);
+  margin-bottom: 0.75rem;
+}
+
+html[lang="my"] .doc-card__meta {
+  letter-spacing: 0;
+}
+
+.doc-card__desc {
+  font-size: 0.96rem;
+  line-height: 1.7;
+  color: var(--ink-secondary);
+}
+
+.doc-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.doc-card__viewer {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.doc-card__viewer[hidden] {
+  display: none;
+}
+
+.doc-card__iframe {
+  width: 100%;
+  height: clamp(460px, 68vh, 680px);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xs);
+  background-color: var(--bg-alabaster);
+  display: block;
+}
+
+.doc-card__fallback {
+  margin-top: 0.75rem;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+  text-align: center;
+}
+
+@media (max-width: 560px) {
+  .doc-card__header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+/* Daily Meditation Schedule */
+.schedule-card {
+  max-width: 880px;
+  margin: 0 auto;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-top: 2px solid var(--accent-gold);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+}
+
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.schedule-table thead th {
+  padding: 1rem 1.75rem;
+  background-color: var(--bg-sand);
+  border-bottom: 1px solid var(--border-subtle);
+  font-family: var(--font-body);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent-gold-hover);
+}
+
+html[lang="my"] .schedule-table thead th {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.88rem;
+}
+
+.schedule-table tbody tr {
+  border-bottom: 1px solid var(--border-subtle);
+  transition: background-color var(--dur-fast);
+}
+
+.schedule-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.schedule-table td {
+  padding: 1.05rem 1.75rem;
+  vertical-align: top;
+}
+
+.schedule-time {
+  width: 245px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  font-size: 0.96rem;
+  color: var(--ink-primary);
+}
+
+.schedule-approx {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 400;
+  color: var(--ink-muted);
+  margin-top: 0.1rem;
+}
+
+.schedule-activity {
+  font-size: 0.99rem;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+.schedule-note {
+  display: block;
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+  margin-top: 0.25rem;
+}
+
+.schedule-row--sitting {
+  background-color: rgba(166, 127, 56, 0.065);
+}
+
+.schedule-row--sitting .schedule-activity {
+  color: var(--ink-primary);
+  font-weight: 500;
+}
+
+.schedule-row--alms {
+  background-color: rgba(166, 127, 56, 0.03);
+}
+
+.schedule-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.schedule-badge::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--accent-gold);
+  flex-shrink: 0;
+}
+
+.schedule-footer-note {
+  max-width: 880px;
+  margin: 2rem auto 0;
+}
+
+@media (max-width: 640px) {
+  .schedule-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .schedule-table tbody,
+  .schedule-table tr,
+  .schedule-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .schedule-table tbody tr {
+    padding: 0.95rem 1.25rem;
+  }
+
+  .schedule-table td {
+    padding: 0;
+  }
+
+  .schedule-time {
+    white-space: normal;
+    margin-bottom: 0.2rem;
+    color: var(--accent-gold-hover);
+    font-size: 0.92rem;
+  }
+
+  .schedule-approx {
+    display: inline;
+    margin-top: 0;
+    margin-left: 0.25rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Contact Page — Callout Strip & Interactive 3-Branch Map Switcher
+   -------------------------------------------------------------------------- */
+.contact-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+@media (max-width: 860px) {
+  .contact-strip {
+    grid-template-columns: 1fr;
+  }
+}
+
+.contact-box {
+  padding: 2rem 1.75rem;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.contact-box__icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--accent-gold-soft);
+  color: var(--accent-gold-hover);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.45rem;
+}
+
+.contact-box__icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.contact-box__value {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--ink-primary);
+  font-weight: 500;
+}
+
+.contact-box__value a:hover {
+  color: var(--accent-gold-hover);
+}
+
+.map-switcher {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 2rem;
+  align-items: stretch;
+}
+
+@media (max-width: 960px) {
+  .map-switcher {
+    grid-template-columns: 1fr;
+  }
+}
+
+.map-switcher__list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.branch-select-card {
+  width: 100%;
+  padding: 1.4rem 1.5rem;
+  text-align: left;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid transparent;
+  border-radius: var(--radius-xs);
+  transition: border-color var(--dur-fast), box-shadow var(--dur-fast), background-color var(--dur-fast);
+}
+
+.branch-select-card:hover {
+  border-color: var(--border-gold);
+}
+
+.branch-select-card.is-active {
+  border-color: var(--accent-gold);
+  border-left-width: 4px;
+  background-color: #FFFFFF;
+  box-shadow: var(--shadow-soft);
+}
+
+.branch-select-card__tag {
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  font-weight: 600;
+  display: block;
+  margin-bottom: 0.35rem;
+}
+
+html[lang="my"] .branch-select-card__tag {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.84rem;
+}
+
+.branch-select-card__name {
+  font-family: var(--font-display);
+  font-size: 1.32rem;
+  color: var(--ink-primary);
+  display: block;
+  margin-bottom: 0.45rem;
+}
+
+.branch-select-card__addr {
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+  line-height: 1.55;
+  display: block;
+}
+
+.map-panel {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+}
+
+.map-panel__frame {
+  width: 100%;
+  min-height: 390px;
+  flex: 1;
+  border: 0;
+  background-color: var(--bg-sand-deep);
+}
+
+.map-panel__bar {
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.map-panel__info {
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
+}
+
+.map-panel__coords {
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  margin-top: 0.2rem;
+}
+
+/* Note Callout */
+.note-banner {
+  padding: 1.5rem 1.75rem;
+  background-color: var(--bg-sand);
+  border-left: 3px solid var(--accent-gold);
+  border-radius: 0 var(--radius-xs) var(--radius-xs) 0;
+  color: var(--ink-secondary);
+  font-size: 0.97rem;
+}
